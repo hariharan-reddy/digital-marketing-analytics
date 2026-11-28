@@ -1,0 +1,1201 @@
+Record_ID,Date,Campaign_Name,Marketing_Channel,Campaign_Objective,Ad_Platform,Region,Device,Audience_Segment,Impressions,Clicks,Ad_Spend_INR,Leads,Conversions,New_Customers,Attributed_Revenue_INR,Engagements,Flag_Bad_Date,Flag_Missing_Clicks,Flag_Missing_Spend,Campaign_Date,Month_Key,Month_Name
+DM0001,13-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Desktop,Lookalike,5473,71,619.24,1,0,0,0,927,0,0,0,13-04-2025,2025-04,April
+DM0002,21-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,1302,42,635.89,4,3,0,9254.27,77,0,0,0,21-01-2025,2025-01,January
+DM0003,14-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,Lookalike,21289,209,1613.55,2,2,1,3785.02,3286,0,0,0,14-01-2025,2025-01,January
+DM0004,11-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,New Visitors,4616,118,4656.64,9,3,2,9414.43,331,0,0,0,11-06-2025,2025-06,June
+DM0005,09-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,High Intent,13942,206,1370.17,3,3,3,7959.93,2228,0,0,0,09-01-2025,2025-01,January
+DM0006,11-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,New Visitors,4223,27,348.62,1,0,0,0,99,0,0,0,11-04-2025,2025-04,April
+DM0007,23-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,New Visitors,13482,168,1734.04,4,4,4,7769.03,2112,0,0,0,23-05-2025,2025-05,May
+DM0008,17-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,New Visitors,4760,65,1261.51,3,1,1,2561.14,306,0,0,0,17-05-2025,2025-05,May
+DM0009,23-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,New Visitors,12934,157,3029.26,6,1,1,2225.45,366,0,0,0,23-04-2025,2025-04,April
+DM0010,24-05-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,New Visitors,4702,417,1010.72,47,18,10,90706.84,579,0,0,0,24-05-2025,2025-05,May
+DM0011,18-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,1003,64,2286.9,6,5,3,32559.72,100,0,0,0,18-06-2025,2025-06,June
+DM0012,21-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,New Visitors,4285,65,1391.48,6,4,2,8960.17,290,0,0,0,21-04-2025,2025-04,April
+DM0013,23-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Lookalike,6977,147,17042,21,12,6,56445.08,493,0,0,0,23-02-2025,2025-02,February
+DM0014,05-05-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,New Visitors,2845,94,245.36,7,2,1,5978.35,338,0,0,0,05-05-2025,2025-05,May
+DM0015,31-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Lookalike,1011,79,2096.91,13,9,4,40895.72,112,0,0,0,31-03-2025,2025-03,March
+DM0016,11-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,New Visitors,2684,64,1026.63,3,0,0,0,187,0,0,0,11-04-2025,2025-04,April
+DM0017,10-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,High Intent,6372,59,537.58,0,0,0,0,1050,0,0,0,10-06-2025,2025-06,June
+DM0018,31-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,Unknown,Mobile,Lookalike,1706,81,3267.11,8,4,3,14626.38,163,0,0,0,31-03-2025,2025-03,March
+DM0019,23-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Desktop,Returning Visitors,4083,56,552.03,2,2,1,2973.03,657,0,0,0,23-01-2025,2025-01,January
+DM0020,03-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,4914,251,15240.13,29,13,9,45084.16,491,0,0,0,03-05-2025,2025-05,May
+DM0021,28-05-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,Lookalike,2280,206,3438.34,31,30,26,129786.53,218,0,0,0,28-05-2025,2025-05,May
+DM0022,27-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,New Visitors,4950,261,3624.13,44,20,16,72477.4,359,0,0,0,27-01-2025,2025-01,January
+DM0023,20-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,Existing Customers,1854,35,834.67,0,0,0,0,148,0,0,0,20-03-2025,2025-03,March
+DM0024,03-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,High Intent,3515,13,225.9,2,0,0,0,86,0,0,0,03-04-2025,2025-04,April
+DM0025,04-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,1705,138,2338.15,7,5,4,17546.57,175,0,0,0,04-06-2025,2025-06,June
+DM0026,15-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Returning Visitors,1869,99,1864.9,24,13,8,46756.28,185,0,0,0,15-01-2025,2025-01,January
+DM0027,03-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Desktop,New Visitors,12464,133,1579.28,3,2,1,6454.58,1935,0,0,0,03-03-2025,2025-03,March
+DM0028,09-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,2020,42,1704.7,0,0,0,0,144,0,0,0,09-03-2025,2025-03,March
+DM0029,21-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,New Visitors,5668,219,10158.59,33,13,5,46880.41,590,0,0,0,21-06-2025,2025-06,June
+DM0030,14-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Lookalike,1850,26,574.02,2,2,2,3617.87,138,0,0,0,14-04-2025,2025-04,April
+DM0031,15-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,Returning Visitors,3153,254,595.29,15,13,9,81154.42,380,0,0,0,15-01-2025,2025-01,January
+DM0032,15-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,2594,125,6354.45,6,5,2,18666.11,261,0,0,0,15-03-2025,2025-03,March
+DM0033,26-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Lookalike,1436,81,2922.61,9,3,1,5715.67,119,0,0,0,26-02-2025,2025-02,February
+DM0034,18-04-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,New Visitors,1700,138,304.41,12,6,3,12197.38,208,0,0,0,18-04-2025,2025-04,April
+DM0035,07-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Returning Visitors,3505,59,1912.47,9,2,0,3561.75,369,0,0,0,07-06-2025,2025-06,June
+DM0036,28-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,Returning Visitors,2983,25,528.2,1,0,0,0,57,0,0,0,28-03-2025,2025-03,March
+DM0037,08-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,High Intent,1513,151,3096.83,18,6,5,21201.23,147,0,0,0,08-01-2025,2025-01,January
+DM0038,15-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Desktop,New Visitors,9206,81,942.19,1,1,1,1268.79,1420,0,0,0,15-06-2025,2025-06,June
+DM0039,08-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,New Visitors,4382,122,5785.45,7,1,0,4275.78,457,0,0,0,08-04-2025,2025-04,April
+DM0040,12-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,High Intent,8239,261,4313.46,34,10,8,26451.48,548,0,0,0,12-01-2025,2025-01,January
+DM0041,22-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,High Intent,4130,104,2673.49,4,3,3,7122.72,287,0,0,0,22-03-2025,2025-03,March
+DM0042,08-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,Lookalike,3767,162,3250.25,22,22,16,73949.31,268,0,0,0,08-01-2025,2025-01,January
+DM0043,21-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,New Visitors,4892,195,3152.44,24,12,5,29481.25,338,0,0,0,21-05-2025,2025-05,May
+DM0044,20-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,Lookalike,7273,75,942.06,2,2,2,5242.69,207,0,0,0,20-05-2025,2025-05,May
+DM0045,05-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Existing Customers,1712,184,2921.18,27,12,8,40631.06,188,0,0,0,05-01-2025,2025-01,January
+DM0046,01-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Tablet,New Visitors,1140,79,1783.84,18,12,9,44655.37,104,0,0,0,01-03-2025,2025-03,March
+DM0047,18-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Lookalike,3903,69,1548.34,5,0,0,0,269,0,0,0,18-03-2025,2025-03,March
+DM0048,04-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,High Intent,4653,122,2339.35,3,3,3,13769.54,337,0,0,0,04-03-2025,2025-03,March
+DM0049,07-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,High Intent,1704,131,2404.6,27,20,12,85494.88,152,0,0,0,07-01-2025,2025-01,January
+DM0050,21-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,High Intent,1097,85,1134.79,8,7,5,15629.49,115,0,0,0,21-06-2025,2025-06,June
+DM0051,28-06-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Tablet,New Visitors,2592,341,6107.55,44,22,16,94218.42,254,0,0,0,28-06-2025,2025-06,June
+DM0052,21-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,Returning Visitors,4633,108,2580.48,3,1,1,5026.16,337,0,0,0,21-05-2025,2025-05,May
+DM0053,07-04-2025,Email_Nurture,Email,Retention,Email Platform,North,Tablet,Returning Visitors,2885,242,856.34,21,6,4,18893.42,354,0,0,0,07-04-2025,2025-04,April
+DM0054,26-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,New Visitors,4148,109,12271.05,3,1,1,3194.29,282,0,0,0,26-01-2025,2025-01,January
+DM0055,17-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,New Visitors,4028,137,2728.73,13,6,2,16415.27,276,0,0,0,17-06-2025,2025-06,June
+DM0056,14-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,640,34,1444.41,4,1,1,3061.05,56,0,0,0,14-05-2025,2025-05,May
+DM0057,12-02-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Tablet,Lookalike,1932,97,1486.07,21,8,7,26639.14,193,0,0,0,12-02-2025,2025-02,February
+DM0058,22-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,Lookalike,4072,63,1976.72,3,3,3,12047.88,280,0,0,0,22-05-2025,2025-05,May
+DM0059,29-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Lookalike,2441,144,9449.54,10,10,7,43702.02,246,0,0,0,29-03-2025,2025-03,March
+DM0060,15-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,New Visitors,1916,53,5488.59,6,3,3,10002.75,132,0,0,0,15-02-2025,2025-02,February
+DM0061,26-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,Returning Visitors,3240,62,1138.2,2,2,1,11943.55,230,0,0,0,26-05-2025,2025-05,May
+DM0062,15-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Desktop,Existing Customers,2311,73,1094.62,8,7,5,25924.85,176,0,0,0,15-01-2025,2025-01,January
+DM0063,19-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,New Visitors,9155,462,9056.14,68,48,34,137084.03,613,0,0,0,19-03-2025,2025-03,March
+DM0064,24-02-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Returning Visitors,1834,159,1662.7,42,22,18,86847.67,196,0,0,0,24-02-2025,2025-02,February
+DM0065,12-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,5690,165,3664.67,19,19,16,54565.82,383,0,0,0,12-02-2025,2025-02,February
+DM0066,29-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,New Visitors,885,75,1345.46,15,5,4,13767.18,92,0,0,0,29-05-2025,2025-05,May
+DM0067,21-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,Lookalike,5250,61,673.33,2,1,1,3174.77,121,0,0,0,21-01-2025,2025-01,January
+DM0068,28-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,Returning Visitors,3762,62,1143.25,3,1,0,1461.86,268,0,0,0,28-03-2025,2025-03,March
+DM0069,04-04-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,New Visitors,3105,282,568.34,21,18,11,67392.26,397,0,0,0,04-04-2025,2025-04,April
+DM0070,29-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,High Intent,2302,103,4603.47,13,8,7,30622.03,237,0,0,0,29-05-2025,2025-05,May
+DM0071,03-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,High Intent,879,51,2483.92,4,4,3,16260.23,76,0,0,0,03-01-2025,2025-01,January
+DM0072,23-02-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,High Intent,1408,129,306.57,8,3,2,9106.61,154,0,0,0,23-02-2025,2025-02,February
+DM0073,13-04-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,High Intent,1963,136,2517.06,19,11,8,41433.27,210,0,0,0,13-04-2025,2025-04,April
+DM0074,23-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Lookalike,8536,161,4021.19,8,3,2,16408.56,592,0,0,0,23-04-2025,2025-04,April
+DM0075,19-02-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Lookalike,2211,198,3255.58,33,20,15,58148.78,214,0,0,0,19-02-2025,2025-02,February
+DM0076,11-03-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,Existing Customers,3362,214,519.95,13,13,9,46933.06,380,0,0,0,11-03-2025,2025-03,March
+DM0077,17-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Desktop,Returning Visitors,5857,232,3055.94,23,17,11,60871.87,411,0,0,0,17-01-2025,2025-01,January
+DM0078,06-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,2189,39,1134.72,1,0,0,0,138,0,0,0,06-01-2025,2025-01,January
+DM0079,14-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,1980,44,1149.67,3,0,0,0,160,0,0,0,14-04-2025,2025-04,April
+DM0080,17-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Tablet,Returning Visitors,5104,50,519.41,3,1,1,1412.7,818,0,0,0,17-05-2025,2025-05,May
+DM0081,21-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,New Visitors,8654,108,1144.02,4,0,0,0,209,0,0,0,21-06-2025,2025-06,June
+DM0082,20-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,Lookalike,3633,80,1600.57,2,2,1,5191.96,264,0,0,0,20-02-2025,2025-02,February
+DM0083,08-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Mobile,New Visitors,5401,125,12353.55,19,7,5,24356.87,353,0,0,0,08-03-2025,2025-03,March
+DM0084,03-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Desktop,Existing Customers,8426,84,NULL,4,3,3,7767.61,233,0,0,1,03-06-2025,2025-06,June
+DM0085,08-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Existing Customers,1568,128,420.23,6,4,3,16293.06,208,0,0,0,08-01-2025,2025-01,January
+DM0086,04-02-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,Returning Visitors,2304,83,142.69,9,4,3,21510.16,269,0,0,0,04-02-2025,2025-02,February
+DM0087,22-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,Returning Visitors,3012,33,377.66,1,0,0,0,81,0,0,0,22-06-2025,2025-06,June
+DM0088,09-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,New Visitors,1987,81,3407.14,10,6,5,18287.77,196,0,0,0,09-04-2025,2025-04,April
+DM0089,21-05-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,Existing Customers,2866,58,4303.34,9,4,2,16208.81,189,0,0,0,21-05-2025,2025-05,May
+DM0090,17-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,New Visitors,4766,55,484.93,2,1,0,2501.09,724,0,0,0,17-06-2025,2025-06,June
+DM0091,15-06-2025,Email_Nurture,Email,Retention,Email Platform,West,Desktop,Lookalike,739,63,121.25,3,3,2,12985.63,89,0,0,0,15-06-2025,2025-06,June
+DM0092,05-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,High Intent,2853,105,1557,16,3,1,5234.63,214,0,0,0,05-06-2025,2025-06,June
+DM0093,06-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Desktop,Returning Visitors,4785,237,2967.29,24,11,6,22087.21,360,0,0,0,06-05-2025,2025-05,May
+DM0094,28-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,New Visitors,6455,32,396.27,0,0,0,0,149,0,0,0,28-02-2025,2025-02,February
+DM0095,13-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,Existing Customers,3117,109,1611.94,12,4,3,13113.11,242,0,0,0,13-04-2025,2025-04,April
+DM0096,01-04-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,High Intent,3457,225,412.85,17,17,12,77553.69,388,0,0,0,01-04-2025,2025-04,April
+DM0097,22-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,New Visitors,6424,279,3974.2,42,26,20,76928.53,447,0,0,0,22-03-2025,2025-03,March
+DM0098,28-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Lookalike,1852,89,1923.71,10,5,5,19748.74,202,0,0,0,28-04-2025,2025-04,April
+DM0099,08-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,3473,125,5428.95,9,9,7,31340.36,371,0,0,0,08-01-2025,2025-01,January
+DM0100,26-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,New Visitors,4360,81,1480.54,6,1,1,1810.24,303,0,0,0,26-06-2025,2025-06,June
+DM0101,20-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,Returning Visitors,5380,43,658.97,1,1,1,2873.55,129,0,0,0,20-05-2025,2025-05,May
+DM0102,23-02-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,Lookalike,1680,96,269.9,9,2,2,5795.02,192,0,0,0,23-02-2025,2025-02,February
+DM0103,13-02-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Existing Customers,2291,225,3829.13,45,27,20,101809.11,213,0,0,0,13-02-2025,2025-02,February
+DM0104,04-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,Existing Customers,20642,203,2463.83,6,1,0,1727.5,546,0,0,0,04-01-2025,2025-01,January
+DM0105,30-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Lookalike,7627,122,3429.8,6,6,5,16408.29,560,0,0,0,30-06-2025,2025-06,June
+DM0106,03-01-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,New Visitors,2231,192,3492.66,32,17,8,66786.67,224,0,0,0,03-01-2025,2025-01,January
+DM0107,07-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,2283,41,859.8,1,1,1,3646.54,162,0,0,0,07-03-2025,2025-03,March
+DM0108,09-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,High Intent,7900,45,461.9,2,2,2,5419.24,200,0,0,0,09-04-2025,2025-04,April
+DM0109,09-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Returning Visitors,3559,153,5318.28,6,6,4,20530.74,361,0,0,0,09-04-2025,2025-04,April
+DM0110,26-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,4962,72,1365.2,4,4,3,12359.37,359,0,0,0,26-06-2025,2025-06,June
+DM0111,19-02-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,New Visitors,2020,98,151.46,8,4,2,20434.78,231,0,0,0,19-02-2025,2025-02,February
+DM0112,21-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Returning Visitors,1386,39,4700.7,10,3,2,11152.98,97,0,0,0,21-04-2025,2025-04,April
+DM0113,06-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,High Intent,3123,50,7177.15,13,4,4,8954.29,230,0,0,0,06-01-2025,2025-01,January
+DM0114,28-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Returning Visitors,7645,88,1676.21,4,3,3,11031.39,526,0,0,0,28-02-2025,2025-02,February
+DM0115,29-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,New Visitors,3517,140,1786.06,9,6,4,19142.12,259,0,0,0,29-04-2025,2025-04,April
+DM0116,16-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,Lookalike,4767,93,2033.75,5,5,4,13024.11,316,0,0,0,16-02-2025,2025-02,February
+DM0117,08-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Lookalike,2100,39,936.09,2,0,0,0,156,0,0,0,08-04-2025,2025-04,April
+DM0118,08-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,Lookalike,4591,106,4063.16,11,2,2,5130.7,338,0,0,0,08-03-2025,2025-03,March
+DM0119,23-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Existing Customers,7838,159,2873.11,13,4,4,11474.19,531,0,0,0,23-04-2025,2025-04,April
+DM0120,02-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Lookalike,8016,297,5384.44,20,13,10,42692.26,592,0,0,0,02-04-2025,2025-04,April
+DM0121,14-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,High Intent,2907,130,5939.82,11,6,3,20341.05,291,0,0,0,14-03-2025,2025-03,March
+DM0122,03-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,New Visitors,5449,57,1076.35,2,1,1,13164.36,387,0,0,0,03-01-2025,2025-01,January
+DM0123,21-02-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,High Intent,4361,333,873.44,16,16,10,52931.35,538,0,0,0,21-02-2025,2025-02,February
+DM0124,18-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,New Visitors,3357,49,817.29,1,1,1,3299.07,239,0,0,0,18-04-2025,2025-04,April
+DM0125,05-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,High Intent,5043,208,2905.01,18,10,10,30938.68,345,0,0,0,05-06-2025,2025-06,June
+DM0126,20-06-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Lookalike,1063,97,2295.88,21,12,9,38949.38,98,0,0,0,20-06-2025,2025-06,June
+DM0127,07-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Existing Customers,4067,55,1700.22,2,1,1,3579.77,276,0,0,0,07-03-2025,2025-03,March
+DM0128,18-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,New Visitors,3809,74,1433.27,2,1,1,3074.25,254,0,0,0,18-02-2025,2025-02,February
+DM0129,28-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,Lookalike,1978,188,3528.94,39,24,16,77644.11,191,0,0,0,28-02-2025,2025-02,February
+DM0130,12-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,High Intent,3086,61,1186.03,2,2,1,6559.67,229,0,0,0,12-05-2025,2025-05,May
+DM0131,06-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,Lookalike,5580,143,3591.87,7,0,0,0,410,0,0,0,06-06-2025,2025-06,June
+DM0132,13-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,High Intent,754,72,1738.39,18,4,3,24653.6,81,0,0,0,13-01-2025,2025-01,January
+DM0133,15-03-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,High Intent,881,34,639.82,8,1,0,3371.94,97,0,0,0,15-03-2025,2025-03,March
+DM0134,30-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,New Visitors,2932,91,2415.78,1,0,0,0,192,0,0,0,30-05-2025,2025-05,May
+DM0135,26-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,Lookalike,7372,89,837.6,3,3,2,13973.76,1177,0,0,0,26-01-2025,2025-01,January
+DM0136,06-02-2025,Email_Nurture,Email,Retention,Email Platform,East,Tablet,Returning Visitors,1873,135,258.04,6,2,2,4434.21,224,0,0,0,06-02-2025,2025-02,February
+DM0137,25-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Tablet,Returning Visitors,9890,79,851.65,2,0,0,0,223,0,0,0,25-03-2025,2025-03,March
+DM0138,11-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,2708,162,5825.76,10,10,9,32307.27,304,0,0,0,11-04-2025,2025-04,April
+DM0139,16-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,Existing Customers,1574,83,3446.04,15,6,5,18261.3,144,0,0,0,16-04-2025,2025-04,April
+DM0140,14-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Lookalike,4840,105,1762.06,7,3,3,8572.48,378,0,0,0,14-05-2025,2025-05,May
+DM0141,06-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,3832,97,2227.1,5,0,0,0,272,0,0,0,06-01-2025,2025-01,January
+DM0142,13-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,5824,181,2388.17,21,13,9,53659.52,385,0,0,0,13-01-2025,2025-01,January
+DM0143,26-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,New Visitors,2118,44,3522.9,7,3,2,7642.69,138,0,0,0,26-04-2025,2025-04,April
+DM0144,05-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Desktop,Returning Visitors,10613,123,1139.94,2,2,2,7392,1678,0,0,0,05-04-2025,2025-04,April
+DM0145,27-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Lookalike,1977,54,2314.81,7,5,4,14435.45,210,0,0,0,27-05-2025,2025-05,May
+DM0146,17-02-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,New Visitors,1418,120,166.98,11,5,3,29675.26,166,0,0,0,17-02-2025,2025-02,February
+DM0147,09-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Tablet,Lookalike,3749,69,1605.61,4,4,2,14797.23,257,0,0,0,09-05-2025,2025-05,May
+DM0148,01-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,Lookalike,3626,37,536.4,1,0,0,0,102,0,0,0,01-04-2025,2025-04,April
+DM0149,12-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Lookalike,2295,120,4810.11,18,6,3,17716.7,242,0,0,0,12-04-2025,2025-04,April
+DM0150,21-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Desktop,High Intent,3633,123,2032.53,8,8,4,20929.85,235,0,0,0,21-04-2025,2025-04,April
+DM0151,27-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Returning Visitors,3060,45,3991.04,7,7,7,21660.51,223,0,0,0,27-02-2025,2025-02,February
+DM0152,06-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Returning Visitors,2722,41,819.09,2,1,1,1605.12,202,0,0,0,06-03-2025,2025-03,March
+DM0153,18-04-2025,Email_Nurture,Email,Retention,Email Platform,East,Desktop,Returning Visitors,1405,93,266.34,12,3,2,14466.01,161,0,0,0,18-04-2025,2025-04,April
+DM0154,01-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,New Visitors,3919,57,1411.61,2,2,2,5459.56,281,0,0,0,01-02-2025,2025-02,February
+DM0155,30-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Tablet,New Visitors,18761,259,1558.97,4,2,2,3663.33,2980,0,0,0,30-05-2025,2025-05,May
+DM0156,27-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,1363,53,2168.35,4,2,2,4075.57,119,0,0,0,27-02-2025,2025-02,February
+DM0157,31-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,New Visitors,4078,46,559.06,2,1,1,1110.67,97,0,0,0,31-03-2025,2025-03,March
+DM0158,12-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,High Intent,8750,49,342.77,0,0,0,0,1401,0,0,0,12-02-2025,2025-02,February
+DM0159,19-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Existing Customers,1312,87,3939.27,9,7,6,22490,137,0,0,0,19-01-2025,2025-01,January
+DM0160,01-02-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Lookalike,4702,227,518.66,29,14,11,55053.05,543,0,0,0,01-02-2025,2025-02,February
+DM0161,24-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,New Visitors,2591,38,806.9,2,1,1,1370.07,169,0,0,0,24-01-2025,2025-01,January
+DM0162,27-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Mobile,Existing Customers,5626,109,6631.24,7,6,5,28733.62,375,0,0,0,27-01-2025,2025-01,January
+DM0163,22-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,High Intent,8502,73,707.84,1,1,0,2907.76,1382,0,0,0,22-05-2025,2025-05,May
+DM0164,20-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,New Visitors,1249,62,2396.45,8,0,0,0,132,0,0,0,20-05-2025,2025-05,May
+DM0165,01-02-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,Returning Visitors,2516,130,191.54,7,2,2,8527.51,304,0,0,0,01-02-2025,2025-02,February
+DM0166,27-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,High Intent,9309,196,3624.77,7,5,3,16339.26,639,0,0,0,27-02-2025,2025-02,February
+DM0167,11-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,1645,25,716.52,0,0,0,0,116,0,0,0,11-02-2025,2025-02,February
+DM0168,26-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,High Intent,1761,110,5241.93,7,5,4,18946.05,173,0,0,0,26-04-2025,2025-04,April
+DM0169,16-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,New Visitors,12938,123,1866.39,2,2,2,4011.87,325,0,0,0,16-03-2025,2025-03,March
+DM0170,03-04-2025,Email_Nurture,Email,Retention,Email Platform,South,Tablet,New Visitors,4962,453,549.26,19,16,13,49091.63,598,0,0,0,03-04-2025,2025-04,April
+DM0171,01-02-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,New Visitors,2157,86,224.09,7,2,1,9374.28,243,0,0,0,01-02-2025,2025-02,February
+DM0172,01-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Returning Visitors,3309,173,8161.92,28,11,11,35504.15,354,0,0,0,01-01-2025,2025-01,January
+DM0173,21-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,New Visitors,4390,45,495.84,2,0,0,0,103,0,0,0,21-06-2025,2025-06,June
+DM0174,08-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,New Visitors,3576,39,1026.17,1,0,0,0,250,0,0,0,08-02-2025,2025-02,February
+DM0175,16-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Desktop,Returning Visitors,5535,178,2122.38,14,7,6,15685.64,415,0,0,0,16-05-2025,2025-05,May
+DM0176,04-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Returning Visitors,3531,83,11040.88,12,6,5,23453.96,232,0,0,0,04-03-2025,2025-03,March
+DM0177,28-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,Lookalike,3870,79,9225.75,8,4,4,16783.42,281,0,0,0,28-04-2025,2025-04,April
+DM0178,30-05-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,New Visitors,3471,217,5022.4,15,11,8,55294.07,329,0,0,0,30-05-2025,2025-05,May
+DM0179,18-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,New Visitors,4881,70,1744.89,2,0,0,0,342,0,0,0,18-03-2025,2025-03,March
+DM0180,27-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,Returning Visitors,4897,74,937.04,5,2,2,5979.86,365,0,0,0,27-04-2025,2025-04,April
+DM0181,11-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Returning Visitors,1975,110,6686.59,14,9,6,27556.56,204,0,0,0,11-06-2025,2025-06,June
+DM0182,19-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,New Visitors,4935,106,15808.05,17,6,4,15398.84,389,0,0,0,19-04-2025,2025-04,April
+DM0183,10-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Desktop,Lookalike,4033,34,310.3,2,0,0,0,97,0,0,0,10-05-2025,2025-05,May
+DM0184,14-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,1780,65,3394.49,5,5,3,17930.29,179,0,0,0,14-01-2025,2025-01,January
+DM0185,01-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,2143,91,3731.25,19,8,6,33679.29,230,0,0,0,01-06-2025,2025-06,June
+DM0186,14-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,High Intent,6717,123,3254.88,9,3,2,8513.95,494,0,0,0,14-06-2025,2025-06,June
+DM0187,11-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Lookalike,2851,124,5107.49,10,3,2,7645.27,278,0,0,0,11-03-2025,2025-03,March
+DM0188,14-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,Lookalike,6373,32,563.82,0,0,0,0,158,0,0,0,14-01-2025,2025-01,January
+DM0189,10-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Returning Visitors,4326,237,9809.36,14,9,6,28680.54,399,0,0,0,10-03-2025,2025-03,March
+DM0190,11-03-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,New Visitors,1284,115,2557.17,26,17,11,58120.09,126,0,0,0,11-03-2025,2025-03,March
+DM0191,03-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,Returning Visitors,2263,37,760,1,1,1,1983.06,161,0,0,0,03-03-2025,2025-03,March
+DM0192,04-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Desktop,New Visitors,8131,70,470.25,0,0,0,0,1247,0,0,0,04-02-2025,2025-02,February
+DM0193,15-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,2816,51,1913.65,5,2,1,5884.46,304,0,0,0,15-05-2025,2025-05,May
+DM0194,26-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Tablet,New Visitors,2774,171,7235.49,26,18,12,82829.15,267,0,0,0,26-05-2025,2025-05,May
+DM0195,19-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Returning Visitors,6170,263,2538.07,25,15,12,41582.22,441,0,0,0,19-06-2025,2025-06,June
+DM0196,26-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Returning Visitors,3610,109,1586.91,15,9,5,20336.98,264,0,0,0,26-03-2025,2025-03,March
+DM0197,11-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,New Visitors,6363,258,3805.69,28,11,8,45657.81,443,0,0,0,11-02-2025,2025-02,February
+DM0198,18-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Lookalike,2639,44,679.04,1,1,0,3353.07,190,0,0,0,18-04-2025,2025-04,April
+DM0199,07-03-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Existing Customers,1764,224,485.12,20,11,8,44135.77,204,0,0,0,07-03-2025,2025-03,March
+DM0200,14-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,Returning Visitors,5344,150,16059.77,29,15,11,38763.9,379,0,0,0,14-01-2025,2025-01,January
+DM0201,20-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,Lookalike,6407,48,579.72,1,1,1,2423.9,139,0,0,0,20-01-2025,2025-01,January
+DM0202,02-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Unknown,5269,80,1539,1,0,0,0,340,0,0,0,02-02-2025,2025-02,February
+DM0203,31-01-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,New Visitors,1302,100,1765.45,5,3,3,11204.31,150,0,0,0,31-01-2025,2025-01,January
+DM0204,13-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,High Intent,2427,56,999.61,2,0,0,0,174,0,0,0,13-06-2025,2025-06,June
+DM0205,24-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Returning Visitors,1712,75,3485.68,5,5,3,22029,169,0,0,0,24-03-2025,2025-03,March
+DM0206,16-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,New Visitors,6193,90,2152.46,7,7,6,19352.31,415,0,0,0,16-04-2025,2025-04,April
+DM0207,10-03-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,New Visitors,2600,177,289.69,12,6,3,18097.28,295,0,0,0,10-03-2025,2025-03,March
+DM0208,26-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,New Visitors,3605,420,11896.59,95,47,36,176508.32,375,0,0,0,26-05-2025,2025-05,May
+DM0209,02-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Tablet,New Visitors,3807,78,1534.14,3,1,1,3168.39,243,0,0,0,02-05-2025,2025-05,May
+DM0210,10-06-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,High Intent,2767,186,4146.95,29,16,8,62537.02,276,0,0,0,10-06-2025,2025-06,June
+DM0211,14-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Lookalike,2103,108,1941.62,21,14,10,58146.55,214,0,0,0,14-03-2025,2025-03,March
+DM0212,09-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,3228,134,6795.64,14,6,3,26654.05,308,0,0,0,09-05-2025,2025-05,May
+DM0213,23-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,Existing Customers,727,28,918.92,3,3,3,6015.23,78,0,0,0,23-03-2025,2025-03,March
+DM0214,12-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Desktop,Returning Visitors,3263,60,546.77,0,0,0,0,510,0,0,0,12-04-2025,2025-04,April
+DM0215,28-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,High Intent,2966,72,2888.44,6,5,4,15791.7,295,0,0,0,28-06-2025,2025-06,June
+DM0216,24-01-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,Returning Visitors,4037,205,339.57,11,11,7,36749.32,497,0,0,0,24-01-2025,2025-01,January
+DM0217,26-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Mobile,Returning Visitors,5458,62,333.53,0,0,0,0,894,0,0,0,26-02-2025,2025-02,February
+DM0218,10-02-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Returning Visitors,5372,266,5323.57,52,30,20,105028.3,551,0,0,0,10-02-2025,2025-02,February
+DM0219,08-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,Existing Customers,6883,88,1181.73,5,1,0,4963.21,143,0,0,0,08-02-2025,2025-02,February
+DM0220,20-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,High Intent,1702,186,3203.46,40,26,22,123879.02,168,0,0,0,20-02-2025,2025-02,February
+DM0221,12-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,New Visitors,7718,294,3343.71,42,14,11,49976.31,569,0,0,0,12-03-2025,2025-03,March
+DM0222,15-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Desktop,New Visitors,7215,89,594.51,2,2,2,6607.8,1169,0,0,0,15-02-2025,2025-02,February
+DM0223,13-04-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,Returning Visitors,3130,170,378.6,9,3,2,7610.47,378,0,0,0,13-04-2025,2025-04,April
+DM0224,21-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,4088,53,1313.56,4,2,1,2511.22,274,0,0,0,21-03-2025,2025-03,March
+DM0225,21-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,New Visitors,6060,168,3425.5,9,2,1,5424.09,433,0,0,0,21-03-2025,2025-03,March
+DM0226,13-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Tablet,New Visitors,2076,24,218.34,1,1,0,1930.35,321,0,0,0,13-05-2025,2025-05,May
+DM0227,06-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Mobile,New Visitors,6222,148,20575.92,10,6,4,19418.46,436,0,0,0,06-06-2025,2025-06,June
+DM0228,17-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Returning Visitors,1371,75,3298.56,6,6,3,25677.79,132,0,0,0,17-05-2025,2025-05,May
+DM0229,24-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,High Intent,1043,35,1674.39,7,1,1,2710.87,96,0,0,0,24-02-2025,2025-02,February
+DM0230,24-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,High Intent,1871,115,6348.94,12,8,6,26620.98,185,0,0,0,24-04-2025,2025-04,April
+DM0231,16-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,New Visitors,4553,180,3462.87,37,12,9,49590.68,324,0,0,0,16-04-2025,2025-04,April
+DM0232,22-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Existing Customers,2250,106,204.16,16,10,9,38558.22,286,0,0,0,22-01-2025,2025-01,January
+DM0233,10-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Tablet,Returning Visitors,741,43,2315.82,1,1,0,1323.59,93,0,0,0,10-02-2025,2025-02,February
+DM0234,02-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Returning Visitors,2090,56,2312.2,3,3,3,13798.22,216,0,0,0,02-01-2025,2025-01,January
+DM0235,15-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,Existing Customers,6258,108,1121.15,3,1,1,2339.52,1018,0,0,0,15-02-2025,2025-02,February
+DM0236,02-03-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,High Intent,1017,80,1535.19,24,7,5,19324.43,85,0,0,0,02-03-2025,2025-03,March
+DM0237,26-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,New Visitors,5045,100,2011.62,3,2,1,6798.07,340,0,0,0,26-04-2025,2025-04,April
+DM0238,24-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,New Visitors,4631,47,253.99,0,0,0,0,756,0,0,0,24-01-2025,2025-01,January
+DM0239,22-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,New Visitors,7140,102,2842.83,8,4,2,19387.84,483,0,0,0,22-05-2025,2025-05,May
+DM0240,24-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,New Visitors,1840,188,2203.83,39,19,14,65441.71,169,0,0,0,24-05-2025,2025-05,May
+DM0241,01-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,6809,147,3270.16,5,3,3,8949.09,473,0,0,0,01-04-2025,2025-04,April
+DM0242,12-05-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Desktop,Returning Visitors,4355,107,10114.1,12,3,0,7913.36,289,0,0,0,12-05-2025,2025-05,May
+DM0243,05-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Desktop,Existing Customers,4036,128,13022.24,9,7,5,18963.23,293,0,0,0,05-06-2025,2025-06,June
+DM0244,09-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,New Visitors,8490,121,1309.62,0,0,0,0,1397,0,0,0,09-06-2025,2025-06,June
+DM0245,11-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,Existing Customers,3345,21,444.5,2,0,0,0,231,0,0,0,11-06-2025,2025-06,June
+DM0246,13-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,High Intent,2489,95,4556.4,9,9,7,39086.16,277,0,0,0,13-03-2025,2025-03,March
+DM0247,16-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Mobile,New Visitors,4450,56,4505.14,3,3,1,8287.52,304,0,0,0,16-04-2025,2025-04,April
+DM0248,23-02-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,Existing Customers,2503,208,547.04,24,17,11,62041.28,323,0,0,0,23-02-2025,2025-02,February
+DM0249,03-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Returning Visitors,2363,47,1170.82,2,2,1,17317.94,176,0,0,0,03-02-2025,2025-02,February
+DM0250,10-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,High Intent,2086,30,2709.94,5,2,1,4842.06,146,0,0,0,10-01-2025,2025-01,January
+DM0251,27-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,New Visitors,6128,165,18151.3,15,14,10,52697.26,421,0,0,0,27-02-2025,2025-02,February
+DM0252,12-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Desktop,New Visitors,2803,101,1610.79,5,2,1,7036.51,182,0,0,0,12-03-2025,2025-03,March
+DM0253,25-05-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Returning Visitors,6924,123,11045.39,20,7,4,18808.33,454,0,0,0,25-05-2025,2025-05,May
+DM0254,30-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,Existing Customers,1975,96,5065.42,7,2,2,6804.19,194,0,0,0,30-03-2025,2025-03,March
+DM0255,14-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,3426,89,1949.02,6,6,3,16370.77,236,0,0,0,14-04-2025,2025-04,April
+DM0256,11-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,Returning Visitors,4452,37,354.37,1,0,0,0,110,0,0,0,11-03-2025,2025-03,March
+DM0257,25-06-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,New Visitors,2044,104,247.38,8,2,0,9677.04,256,0,0,0,25-06-2025,2025-06,June
+DM0258,04-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,High Intent,8675,104,857.63,5,1,1,1717.01,1395,0,0,0,04-02-2025,2025-02,February
+DM0259,16-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Desktop,Lookalike,3777,82,7229.46,13,3,1,8463.73,299,0,0,0,16-01-2025,2025-01,January
+DM0260,02-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Returning Visitors,3616,123,5176.4,24,5,3,13767.58,350,0,0,0,02-03-2025,2025-03,March
+DM0261,13-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Lookalike,3242,127,5879.38,11,10,9,37257.51,336,0,0,0,13-05-2025,2025-05,May
+DM0262,08-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,New Visitors,3583,70,2600.64,5,1,1,3872.52,238,0,0,0,08-03-2025,2025-03,March
+DM0263,06-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,New Visitors,1853,153,1649.67,27,13,11,58164.26,177,0,0,0,06-02-2025,2025-02,February
+DM0264,15-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Desktop,New Visitors,12951,168,1230.53,2,0,0,0,2100,0,0,0,15-01-2025,2025-01,January
+DM0265,15-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,1455,166,3973.88,26,12,7,51820.04,136,0,0,0,15-06-2025,2025-06,June
+DM0266,22-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Returning Visitors,2763,61,1706.11,2,2,2,3152.1,202,0,0,0,22-05-2025,2025-05,May
+DM0267,26-05-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,New Visitors,1167,67,203.86,2,0,0,0,123,0,0,0,26-05-2025,2025-05,May
+DM0268,30-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Returning Visitors,5202,74,1576.8,5,1,0,4445.25,360,0,0,0,30-01-2025,2025-01,January
+DM0269,10-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,New Visitors,2164,109,5952.38,13,7,3,22765.78,211,0,0,0,10-03-2025,2025-03,March
+DM0270,14-04-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Lookalike,1619,102,1916.08,21,12,10,44242.3,164,0,0,0,14-04-2025,2025-04,April
+DM0271,20-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,Returning Visitors,9121,119,1125.79,1,0,0,0,1522,0,0,0,20-01-2025,2025-01,January
+DM0272,27-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Existing Customers,950,20,1068.13,3,0,0,0,87,0,0,0,27-05-2025,2025-05,May
+DM0273,22-01-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,New Visitors,1498,132,236.85,5,4,3,9512.54,169,0,0,0,22-01-2025,2025-01,January
+DM0274,15-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Tablet,Existing Customers,1368,42,2162.57,5,5,4,14506.07,144,0,0,0,15-03-2025,2025-03,March
+DM0275,14-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,2139,236,5476.02,33,20,14,69652.05,233,0,0,0,14-06-2025,2025-06,June
+DM0276,16-02-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Returning Visitors,1488,172,1937.36,38,20,12,68578.56,129,0,0,0,16-02-2025,2025-02,February
+DM0277,15-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,High Intent,1712,54,1378.34,2,2,2,3252.99,168,0,0,0,15-01-2025,2025-01,January
+DM0278,03-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,2644,119,4337.11,11,11,9,53317.73,289,0,0,0,03-06-2025,2025-06,June
+DM0279,30-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Desktop,New Visitors,7677,161,14384.2,11,9,6,20051.37,537,0,0,0,30-03-2025,2025-03,March
+DM0280,22-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Returning Visitors,2648,260,7324.7,41,22,15,83331.28,254,0,0,0,22-05-2025,2025-05,May
+DM0281,01-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Desktop,New Visitors,4516,89,1397.89,13,7,7,27853.51,341,0,0,0,01-06-2025,2025-06,June
+DM0282,28-04-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,New Visitors,1540,140,439.43,5,5,3,19128.18,165,0,0,0,28-04-2025,2025-04,April
+DM0283,30-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Existing Customers,7214,123,2270.8,2,0,0,0,539,0,0,0,30-04-2025,2025-04,April
+DM0284,26-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,Returning Visitors,3973,92,1813.71,1,1,0,2154.39,279,0,0,0,26-05-2025,2025-05,May
+DM0285,31-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,High Intent,3686,71,1571.16,4,4,3,12698.51,281,0,0,0,31-01-2025,2025-01,January
+DM0286,13-04-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Returning Visitors,2872,234,4293.41,20,14,9,43942.16,262,0,0,0,13-04-2025,2025-04,April
+DM0287,06-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,1921,80,4207.91,4,3,2,17482.61,198,0,0,0,06-02-2025,2025-02,February
+DM0288,13-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,Existing Customers,8352,58,708.12,2,0,0,0,189,0,0,0,13-03-2025,2025-03,March
+DM0289,27-06-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,New Visitors,4247,281,629.65,31,12,10,46876.18,521,0,0,0,27-06-2025,2025-06,June
+DM0290,21-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Tablet,Returning Visitors,4789,176,4317.22,16,7,6,16292.46,340,0,0,0,21-02-2025,2025-02,February
+DM0291,14-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,High Intent,1128,54,1800.62,3,1,1,6009.84,114,0,0,0,14-06-2025,2025-06,June
+DM0292,02-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,7270,344,4469.58,16,6,3,14404.66,521,0,0,0,02-03-2025,2025-03,March
+DM0293,13-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,8401,63,1138.5,2,1,1,3257.2,608,0,0,0,13-06-2025,2025-06,June
+DM0294,09-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,3635,57,1107.01,4,0,0,0,257,0,0,0,09-03-2025,2025-03,March
+DM0295,10-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Returning Visitors,2369,220,3603.31,36,29,22,102117.33,232,0,0,0,10-06-2025,2025-06,June
+DM0296,01-05-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Tablet,Returning Visitors,1809,166,2094.46,34,20,13,97645.16,191,0,0,0,01-05-2025,2025-05,May
+DM0297,02-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Desktop,Existing Customers,3727,35,265.18,0,0,0,0,608,0,0,0,02-01-2025,2025-01,January
+DM0298,14-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Returning Visitors,4688,93,2437.15,6,4,4,14943.49,323,0,0,0,14-06-2025,2025-06,June
+DM0299,02-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Desktop,Lookalike,3091,68,5142.96,9,9,3,26894.63,224,0,0,0,02-04-2025,2025-04,April
+DM0300,30-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,720,31,1285.29,4,3,3,17782.14,72,0,0,0,30-06-2025,2025-06,June
+DM0301,08-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,High Intent,4863,170,2155.5,18,14,10,42985.31,373,0,0,0,08-02-2025,2025-02,February
+DM0302,07-03-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,New Visitors,1380,108,232.31,6,6,4,24248.39,159,0,0,0,07-03-2025,2025-03,March
+DM0303,01-05-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,1055,134,2342.58,20,5,3,17971.63,104,0,0,0,01-05-2025,2025-05,May
+DM0304,18-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,1686,93,4559.64,9,5,5,13457.84,164,0,0,0,18-03-2025,2025-03,March
+DM0305,01-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,4968,136,2846.61,9,9,6,29833.01,362,0,0,0,01-02-2025,2025-02,February
+DM0306,05-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,High Intent,1838,116,4854.27,19,6,6,33160.25,160,0,0,0,05-01-2025,2025-01,January
+DM0307,26-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,2548,135,5475.65,10,4,4,9082.09,241,0,0,0,26-02-2025,2025-02,February
+DM0308,04-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,Returning Visitors,4051,31,363.44,0,0,0,0,102,0,0,0,04-04-2025,2025-04,April
+DM0309,21-04-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,New Visitors,1299,112,234.5,7,3,1,7393.23,162,0,0,0,21-04-2025,2025-04,April
+DM0310,18-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,1586,103,6523.98,9,2,1,5861.15,165,0,0,0,18-04-2025,2025-04,April
+DM0311,22-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,New Visitors,5496,191,4605.58,14,8,6,28872.73,389,0,0,0,22-04-2025,2025-04,April
+DM0312,26-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Lookalike,1292,74,1507.44,18,11,9,44124.41,129,0,0,0,26-01-2025,2025-01,January
+DM0313,15-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,Existing Customers,998,63,3305.36,11,6,3,25216.12,107,0,0,0,15-04-2025,2025-04,April
+DM0314,02-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,High Intent,6531,150,2624.99,9,3,2,11335.34,459,0,0,0,02-05-2025,2025-05,May
+DM0315,02-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,New Visitors,6747,282,3586.87,34,11,7,28382.75,468,0,0,0,02-01-2025,2025-01,January
+DM0316,15-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,3511,161,6133.72,10,10,8,38252.14,346,0,0,0,15-04-2025,2025-04,April
+DM0317,08-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Tablet,New Visitors,1549,41,424.17,3,2,1,4852.43,94,0,0,0,08-02-2025,2025-02,February
+DM0318,03-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Desktop,Lookalike,6116,57,622.68,2,0,0,0,148,0,0,0,03-04-2025,2025-04,April
+DM0319,03-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,11277,143,3465.34,7,3,2,10280.54,770,0,0,0,03-06-2025,2025-06,June
+DM0320,27-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Lookalike,4124,212,7444.07,20,13,6,50244.69,402,0,0,0,27-05-2025,2025-05,May
+DM0321,04-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,New Visitors,1796,134,6615.3,20,11,7,40200.28,177,0,0,0,04-03-2025,2025-03,March
+DM0322,19-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,1008,32,1673.24,4,4,3,9491.05,102,0,0,0,19-02-2025,2025-02,February
+DM0323,25-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,New Visitors,5505,66,684.43,1,0,0,0,137,0,0,0,25-02-2025,2025-02,February
+DM0324,20-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Returning Visitors,3045,110,2353.57,13,10,6,28664.62,243,0,0,0,20-03-2025,2025-03,March
+DM0325,08-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Existing Customers,2404,108,4449.84,8,7,6,24750.13,263,0,0,0,08-05-2025,2025-05,May
+DM0326,20-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,High Intent,5020,126,13314.25,22,9,8,16352.13,366,0,0,0,20-01-2025,2025-01,January
+DM0327,06-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,New Visitors,1215,72,3785.63,4,3,3,7171.78,124,0,0,0,06-05-2025,2025-05,May
+DM0328,27-04-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,High Intent,2241,133,378.47,9,8,4,43405.43,258,0,0,0,27-04-2025,2025-04,April
+DM0329,30-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,4203,80,1545.81,7,1,1,5080.92,293,0,0,0,30-01-2025,2025-01,January
+DM0330,15-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,New Visitors,13899,179,1230.52,4,1,0,4169.62,2192,0,0,0,15-05-2025,2025-05,May
+DM0331,14-05-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,2145,183,3576.13,42,28,22,100496.75,241,0,0,0,14-05-2025,2025-05,May
+DM0332,14-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,Returning Visitors,4600,27,352.7,1,0,0,0,111,0,0,0,14-01-2025,2025-01,January
+DM0333,09-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,4384,95,1688.6,1,1,1,2834.54,306,0,0,0,09-01-2025,2025-01,January
+DM0334,03-05-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,Existing Customers,7022,114,9516.35,14,11,8,39577.42,510,0,0,0,03-05-2025,2025-05,May
+DM0335,02-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Lookalike,1614,89,4691.5,10,6,6,15291.12,147,0,0,0,02-03-2025,2025-03,March
+DM0336,30-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,New Visitors,1619,30,2155.21,3,1,0,1601.4,105,0,0,0,30-06-2025,2025-06,June
+DM0337,05-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,1014,29,720.75,5,2,2,12739.88,111,0,0,0,05-06-2025,2025-06,June
+DM0338,28-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,High Intent,3823,75,1676.51,2,0,0,0,269,0,0,0,28-04-2025,2025-04,April
+DM0339,02-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Tablet,Existing Customers,1207,115,1542.84,9,9,6,33986.55,131,0,0,0,02-01-2025,2025-01,January
+DM0340,11-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,4513,186,2384.26,21,11,6,49798.31,350,0,0,0,11-04-2025,2025-04,April
+DM0341,25-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,New Visitors,1074,46,1706.16,8,8,6,32304.8,122,0,0,0,25-05-2025,2025-05,May
+DM0342,17-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Desktop,High Intent,4262,176,3121.97,25,16,11,45642.33,309,0,0,0,17-06-2025,2025-06,June
+DM0343,04-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Returning Visitors,3926,50,1103.91,1,0,0,0,253,0,0,0,04-02-2025,2025-02,February
+DM0344,08-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Returning Visitors,1203,61,2593.19,3,2,2,7718.78,116,0,0,0,08-03-2025,2025-03,March
+DM0345,22-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,High Intent,814,52,1946.6,1,0,0,0,85,0,0,0,22-02-2025,2025-02,February
+DM0346,05-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Desktop,New Visitors,2290,2,24.4,0,0,0,0,62,0,0,0,05-01-2025,2025-01,January
+DM0347,18-06-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Returning Visitors,3871,302,6721.38,24,15,13,51459.23,369,0,0,0,18-06-2025,2025-06,June
+DM0348,11-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,New Visitors,4306,92,1138.86,10,9,3,29058.08,296,0,0,0,11-06-2025,2025-06,June
+DM0349,06-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Lookalike,2315,72,2180.08,8,2,1,8477.8,242,0,0,0,06-06-2025,2025-06,June
+DM0350,11-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Lookalike,3013,121,5086.7,15,11,10,32148.89,317,0,0,0,11-06-2025,2025-06,June
+DM0351,20-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,4088,157,3162.16,20,16,9,36964.55,288,0,0,0,20-06-2025,2025-06,June
+DM0352,15-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Returning Visitors,6735,173,2704.34,7,2,1,6599.72,496,0,0,0,15-01-2025,2025-01,January
+DM0353,17-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,Lookalike,17124,170,703.86,4,2,1,3943.36,2734,0,0,0,17-04-2025,2025-04,April
+DM0354,14-06-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,High Intent,3442,491,9475.07,65,53,37,215350.32,341,0,0,0,14-06-2025,2025-06,June
+DM0355,01-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Lookalike,6115,93,1994.45,2,2,0,7648.86,421,0,0,0,01-05-2025,2025-05,May
+DM0356,11-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Tablet,High Intent,726,30,678.33,3,0,0,0,63,0,0,0,11-02-2025,2025-02,February
+DM0357,2025/02/30,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,Returning Visitors,5923,229,4150.82,41,25,16,80468.24,431,1,0,0,NULL,NULL,NULL
+DM0358,03-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,1644,69,3090.2,9,1,1,3850.12,159,0,0,0,03-05-2025,2025-05,May
+DM0359,18-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,Returning Visitors,4563,37,581.02,0,0,0,0,131,0,0,0,18-03-2025,2025-03,March
+DM0360,22-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Lookalike,4469,75,1906.89,4,1,1,6645.85,326,0,0,0,22-04-2025,2025-04,April
+DM0361,25-02-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Returning Visitors,1096,67,113,8,1,1,1537.59,127,0,0,0,25-02-2025,2025-02,February
+DM0362,24-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Desktop,Returning Visitors,7329,172,19755.83,19,13,10,35102.05,510,0,0,0,24-04-2025,2025-04,April
+DM0363,03-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,New Visitors,2212,75,5054.85,17,10,10,25638.44,175,0,0,0,03-06-2025,2025-06,June
+DM0364,04-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,New Visitors,2049,123,4510.2,10,6,4,21643.95,206,0,0,0,04-03-2025,2025-03,March
+DM0365,12-05-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Returning Visitors,5620,58,3951.57,3,2,1,6090.34,399,0,0,0,12-05-2025,2025-05,May
+DM0366,30-05-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,High Intent,1281,77,209.03,7,5,3,21588.47,155,0,0,0,30-05-2025,2025-05,May
+DM0367,07-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Returning Visitors,1053,92,150.56,4,4,2,11196.06,135,0,0,0,07-01-2025,2025-01,January
+DM0368,29-05-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Lookalike,1404,126,2118.43,13,13,4,52092.9,139,0,0,0,29-05-2025,2025-05,May
+DM0369,25-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Existing Customers,2640,64,1127.96,5,0,0,0,185,0,0,0,25-06-2025,2025-06,June
+DM0370,21-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Lookalike,695,16,815.36,1,1,0,6004.42,70,0,0,0,21-01-2025,2025-01,January
+DM0371,17-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,New Visitors,5436,73,418.74,1,0,0,0,847,0,0,0,17-04-2025,2025-04,April
+DM0372,26-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Tablet,New Visitors,1407,40,903.91,0,0,0,0,82,0,0,0,26-06-2025,2025-06,June
+DM0373,23-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Returning Visitors,2894,74,10410.98,7,7,5,20300.44,188,0,0,0,23-03-2025,2025-03,March
+DM0374,13-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,1771,84,4790.35,9,9,7,44408.73,190,0,0,0,13-06-2025,2025-06,June
+DM0375,02-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Lookalike,1786,61,2213.44,1,0,0,0,192,0,0,0,02-01-2025,2025-01,January
+DM0376,27-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,Returning Visitors,2607,58,1120.82,1,1,1,710.9,164,0,0,0,27-01-2025,2025-01,January
+DM0377,05-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,High Intent,1829,88,4084.11,10,7,6,21487.4,168,0,0,0,05-05-2025,2025-05,May
+DM0378,19-01-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,Existing Customers,4559,346,601.04,27,12,7,59850.95,580,0,0,0,19-01-2025,2025-01,January
+DM0379,19-06-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,High Intent,2774,359,5894.54,100,40,30,129601.3,279,0,0,0,19-06-2025,2025-06,June
+DM0380,03-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,Returning Visitors,1862,109,322.25,8,4,2,23471.71,195,0,0,0,03-01-2025,2025-01,January
+DM0381,12-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Existing Customers,3494,136,5534.15,15,11,7,51801.72,377,0,0,0,12-05-2025,2025-05,May
+DM0382,28-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Desktop,New Visitors,6534,35,389.33,1,0,0,0,163,0,0,0,28-05-2025,2025-05,May
+DM0383,05-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,New Visitors,5054,63,1656.37,3,3,2,7946.92,346,0,0,0,05-01-2025,2025-01,January
+DM0384,26-04-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,New Visitors,1224,86,241.32,8,8,6,32974.72,157,0,0,0,26-04-2025,2025-04,April
+DM0385,29-04-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Existing Customers,2794,260,5783.49,41,21,15,79586.46,277,0,0,0,29-04-2025,2025-04,April
+DM0386,26-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,1113,153,1902.67,24,16,11,56554.26,119,0,0,0,26-02-2025,2025-02,February
+DM0387,02-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,High Intent,5793,137,4047.45,3,3,3,8647.23,416,0,0,0,02-04-2025,2025-04,April
+DM0388,31-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,Lookalike,5280,232,3647.35,38,21,12,66185.29,387,0,0,0,31-01-2025,2025-01,January
+DM0389,25-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,2079,105,4710.09,17,6,5,21800.95,217,0,0,0,25-02-2025,2025-02,February
+DM0390,20-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,Existing Customers,9053,20,187.32,0,0,0,0,232,0,0,0,20-02-2025,2025-02,February
+DM0391,21-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,High Intent,1203,46,2573.42,3,3,3,9563.7,124,0,0,0,21-05-2025,2025-05,May
+DM0392,18-04-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,Lookalike,1650,72,171.92,7,3,3,8618.09,206,0,0,0,18-04-2025,2025-04,April
+DM0393,22-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,Lookalike,6187,136,1796.55,19,11,8,26878.72,454,0,0,0,22-03-2025,2025-03,March
+DM0394,22-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,Returning Visitors,1929,78,2783.68,3,2,1,5171.33,198,0,0,0,22-02-2025,2025-02,February
+DM0395,30-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Returning Visitors,2425,36,433.29,2,1,1,3907.15,181,0,0,0,30-06-2025,2025-06,June
+DM0396,29-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,New Visitors,1959,100,4318.5,4,1,1,2534.82,198,0,0,0,29-05-2025,2025-05,May
+DM0397,29-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,Returning Visitors,5139,42,520.98,3,3,3,13478.24,134,0,0,0,29-06-2025,2025-06,June
+DM0398,18-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Lookalike,5300,91,1881.14,2,1,1,5134.58,394,0,0,0,18-04-2025,2025-04,April
+DM0399,14-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Tablet,New Visitors,1171,97,1982.88,12,6,4,24837.27,108,0,0,0,14-06-2025,2025-06,June
+DM0400,18-02-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Returning Visitors,3094,243,465.55,20,6,5,21478.94,390,0,0,0,18-02-2025,2025-02,February
+DM0401,30-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,1787,70,2808.18,8,2,2,13164.4,181,0,0,0,30-05-2025,2025-05,May
+DM0402,02-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Existing Customers,1673,66,2000.77,4,4,2,13591.56,161,0,0,0,02-02-2025,2025-02,February
+DM0403,15-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,High Intent,2024,82,6518.22,11,5,3,20958.13,127,0,0,0,15-06-2025,2025-06,June
+DM0404,10-06-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,New Visitors,3879,440,3881.64,76,44,28,172328.06,398,0,0,0,10-06-2025,2025-06,June
+DM0405,16-06-2025,Email_Nurture,Email,Retention,Email Platform,West,Desktop,New Visitors,1910,99,227.71,6,3,3,8943.59,248,0,0,0,16-06-2025,2025-06,June
+DM0406,13-03-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,Returning Visitors,1342,119,211.03,12,3,2,10839.01,171,0,0,0,13-03-2025,2025-03,March
+DM0407,27-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,New Visitors,5628,61,690.32,1,0,0,0,903,0,0,0,27-05-2025,2025-05,May
+DM0408,09-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,High Intent,867,38,449,8,4,3,26486.79,101,0,0,0,09-03-2025,2025-03,March
+DM0409,05-03-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,Lookalike,4101,291,509.24,22,7,7,31799.87,505,0,0,0,05-03-2025,2025-03,March
+DM0410,28-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,New Visitors,2281,77,1471.58,16,6,4,16736.69,152,0,0,0,28-03-2025,2025-03,March
+DM0411,10-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,3868,126,2059.36,13,4,2,22427.49,273,0,0,0,10-05-2025,2025-05,May
+DM0412,06-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,Returning Visitors,1173,82,2619.01,11,2,0,9266.63,110,0,0,0,06-05-2025,2025-05,May
+DM0413,15-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,New Visitors,4197,112,2265.44,7,5,2,13318.84,308,0,0,0,15-01-2025,2025-01,January
+DM0414,02-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,High Intent,2013,112,6334.01,4,2,2,11809.04,207,0,0,0,02-05-2025,2025-05,May
+DM0415,28-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Desktop,New Visitors,3225,52,5262.28,7,3,2,10614.25,206,0,0,0,28-04-2025,2025-04,April
+DM0416,01-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Tablet,New Visitors,1740,44,4363.18,11,1,1,1263.85,126,0,0,0,01-03-2025,2025-03,March
+DM0417,24-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,High Intent,1276,51,2382.21,2,2,0,7169.96,118,0,0,0,24-06-2025,2025-06,June
+DM0418,07-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,Lookalike,7704,46,496.1,1,1,1,2721.49,172,0,0,0,07-05-2025,2025-05,May
+DM0419,22-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Lookalike,3126,79,2053.02,5,1,1,1746.47,216,0,0,0,22-04-2025,2025-04,April
+DM0420,22-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,1799,88,3441.24,13,6,5,10558.06,165,0,0,0,22-06-2025,2025-06,June
+DM0421,14-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,High Intent,2956,219,3164.85,22,9,8,38210.7,291,0,0,0,14-03-2025,2025-03,March
+DM0422,04-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Lookalike,4065,324,5839.73,37,25,15,91009.94,418,0,0,0,04-01-2025,2025-01,January
+DM0423,17-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,High Intent,10668,118,592.09,2,0,0,0,1674,0,0,0,17-03-2025,2025-03,March
+DM0424,07-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Returning Visitors,4095,39,4224.69,9,4,3,10113.92,288,0,0,0,07-06-2025,2025-06,June
+DM0425,13-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Desktop,High Intent,13702,452,4989.97,61,30,22,86617.48,939,0,0,0,13-01-2025,2025-01,January
+DM0426,06-04-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,1099,115,2361.34,22,8,7,34897.14,118,0,0,0,06-04-2025,2025-04,April
+DM0427,08-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Desktop,Lookalike,5313,174,2826.49,33,12,11,31043.15,397,0,0,0,08-06-2025,2025-06,June
+DM0428,15-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Desktop,Lookalike,8283,217,2685.32,18,6,4,17853.09,602,0,0,0,15-06-2025,2025-06,June
+DM0429,21-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Returning Visitors,847,29,1686.06,1,1,0,1230.34,92,0,0,0,21-06-2025,2025-06,June
+DM0430,15-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Tablet,Lookalike,4937,251,9629.59,34,12,9,49391.65,518,0,0,0,15-02-2025,2025-02,February
+DM0431,28-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,High Intent,7172,30,218.63,0,0,0,0,1143,0,0,0,28-03-2025,2025-03,March
+DM0432,19-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Tablet,New Visitors,7445,99,822.67,0,0,0,0,1220,0,0,0,19-05-2025,2025-05,May
+DM0433,06-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Desktop,Existing Customers,1744,50,6133.18,11,11,7,29287.33,120,0,0,0,06-03-2025,2025-03,March
+DM0434,25-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,Existing Customers,4153,145,2747.78,9,6,6,13333.36,267,0,0,0,25-03-2025,2025-03,March
+DM0435,22-06-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,Returning Visitors,3893,183,362.76,13,7,5,24480.54,473,0,0,0,22-06-2025,2025-06,June
+DM0436,15-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,Existing Customers,4096,147,2286.49,14,7,5,22755.61,273,0,0,0,15-06-2025,2025-06,June
+DM0437,22-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,2638,96,4654.04,8,6,6,20112.23,248,0,0,0,22-04-2025,2025-04,April
+DM0438,05-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Returning Visitors,1217,43,1345.11,9,2,0,9928.23,120,0,0,0,05-03-2025,2025-03,March
+DM0439,15-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Mobile,New Visitors,9054,105,740.71,2,0,0,0,1390,0,0,0,15-04-2025,2025-04,April
+DM0440,22-04-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,Returning Visitors,1529,99,153.3,10,3,3,8947.09,177,0,0,0,22-04-2025,2025-04,April
+DM0441,28-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,High Intent,6831,227,3360.44,22,13,11,29627.82,448,0,0,0,28-06-2025,2025-06,June
+DM0442,01-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,Existing Customers,3946,66,1929.9,4,1,1,3420.51,269,0,0,0,01-01-2025,2025-01,January
+DM0443,18-01-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,Lookalike,944,88,174.89,8,6,6,30618.66,113,0,0,0,18-01-2025,2025-01,January
+DM0444,06-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Lookalike,1642,101,191.63,8,6,4,20503.42,213,0,0,0,06-01-2025,2025-01,January
+DM0445,27-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Returning Visitors,464,16,577.32,2,0,0,0,47,0,0,0,27-06-2025,2025-06,June
+DM0446,17-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,High Intent,5370,139,12229.04,18,5,3,10368.47,359,0,0,0,17-01-2025,2025-01,January
+DM0447,12-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,High Intent,5906,107,2477.98,3,3,2,7339.15,411,0,0,0,12-05-2025,2025-05,May
+DM0448,23-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,Lookalike,12022,74,617.06,4,4,2,12412.05,308,0,0,0,23-06-2025,2025-06,June
+DM0449,15-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,New Visitors,12808,98,1524.38,3,3,2,10338.7,350,0,0,0,15-01-2025,2025-01,January
+DM0450,06-01-2025,Email_Nurture,Email,Retention,Email Platform,East,Desktop,High Intent,5136,334,649.77,10,5,4,18269.88,575,0,0,0,06-01-2025,2025-01,January
+DM0451,11-05-2025,Email_Nurture,Email,Retention,Email Platform,North,Tablet,Returning Visitors,4663,323,421.3,37,20,12,92096,551,0,0,0,11-05-2025,2025-05,May
+DM0452,27-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,Existing Customers,9577,127,794.97,2,0,0,0,1562,0,0,0,27-03-2025,2025-03,March
+DM0453,05-05-2025,Email_Nurture,Email,Retention,Email Platform,East,Desktop,High Intent,2183,144,279.83,11,9,7,25604.23,260,0,0,0,05-05-2025,2025-05,May
+DM0454,27-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,Returning Visitors,10852,152,1110.76,2,2,2,4635.72,1776,0,0,0,27-02-2025,2025-02,February
+DM0455,11-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Existing Customers,1289,62,1958.95,10,4,2,11666.82,148,0,0,0,11-06-2025,2025-06,June
+DM0456,13-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Lookalike,2489,29,623.79,0,0,0,0,181,0,0,0,13-02-2025,2025-02,February
+DM0457,16-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Lookalike,1205,34,2625.62,3,2,2,6270.21,110,0,0,0,16-03-2025,2025-03,March
+DM0458,30-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Desktop,New Visitors,4053,98,10031.69,15,4,2,12803.76,257,0,0,0,30-06-2025,2025-06,June
+DM0459,19-04-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Lookalike,4642,338,5737.17,70,35,27,148017.35,462,0,0,0,19-04-2025,2025-04,April
+DM0460,22-01-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,High Intent,1398,112,2418.66,10,7,5,27252.39,156,0,0,0,22-01-2025,2025-01,January
+DM0461,17-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Lookalike,5438,235,3773.51,31,19,13,50758.9,380,0,0,0,17-06-2025,2025-06,June
+DM0462,24-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Returning Visitors,1095,13,1456.55,4,2,1,4983.87,72,0,0,0,24-01-2025,2025-01,January
+DM0463,12-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Tablet,New Visitors,1353,58,2230.25,4,1,1,3420.81,141,0,0,0,12-04-2025,2025-04,April
+DM0464,08-06-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,New Visitors,3657,198,371.56,10,4,3,13444.71,403,0,0,0,08-06-2025,2025-06,June
+DM0465,01-04-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,High Intent,2006,232,2950.56,24,22,16,90394.53,203,0,0,0,01-04-2025,2025-04,April
+DM0466,01-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,1314,72,2918.75,8,3,1,9248.66,140,0,0,0,01-01-2025,2025-01,January
+DM0467,08-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Tablet,New Visitors,13851,125,1451.4,3,3,2,12579.15,329,0,0,0,08-06-2025,2025-06,June
+DM0468,08-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,Returning Visitors,3693,163,3916.32,23,19,15,55639.55,265,0,0,0,08-03-2025,2025-03,March
+DM0469,29-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,New Visitors,10158,95,707.34,4,0,0,0,1596,0,0,0,29-04-2025,2025-04,April
+DM0470,23-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,Existing Customers,3056,72,5724.71,14,14,8,41065.71,216,0,0,0,23-02-2025,2025-02,February
+DM0471,05-03-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Returning Visitors,2306,131,2337.66,20,8,5,24053.76,221,0,0,0,05-03-2025,2025-03,March
+DM0472,30-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Desktop,New Visitors,9536,77,1587.76,1,1,1,4093.73,222,0,0,0,30-04-2025,2025-04,April
+DM0473,29-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,1739,167,2250.6,39,17,10,66154.01,164,0,0,0,29-06-2025,2025-06,June
+DM0474,10-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,New Visitors,1462,54,858.54,8,6,3,30292.49,92,0,0,0,10-02-2025,2025-02,February
+DM0475,06-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,New Visitors,1422,129,2529.15,25,16,12,53230.28,136,0,0,0,06-03-2025,2025-03,March
+DM0476,17-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Existing Customers,1985,84,4148.54,6,0,0,0,194,0,0,0,17-02-2025,2025-02,February
+DM0477,23-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Lookalike,1449,34,653.6,3,3,1,5248.58,98,0,0,0,23-03-2025,2025-03,March
+DM0478,16-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,High Intent,1975,79,3215.94,13,5,4,16242.07,199,0,0,0,16-06-2025,2025-06,June
+DM0479,09-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Desktop,New Visitors,8338,337,4834.9,27,18,16,60397.61,579,0,0,0,09-01-2025,2025-01,January
+DM0480,22-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Returning Visitors,1933,120,2682.79,17,14,12,47248.39,202,0,0,0,22-03-2025,2025-03,March
+DM0481,06-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,High Intent,11076,243,4244.89,47,20,17,48833.24,811,0,0,0,06-05-2025,2025-05,May
+DM0482,18-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Returning Visitors,6172,140,11451.57,11,10,7,32573.74,436,0,0,0,18-01-2025,2025-01,January
+DM0483,21-04-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,New Visitors,3055,161,447.82,13,13,9,58993.07,353,0,0,0,21-04-2025,2025-04,April
+DM0484,15-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,New Visitors,7404,242,4927.89,43,24,15,76061.51,512,0,0,0,15-03-2025,2025-03,March
+DM0485,13-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,High Intent,4544,179,2384.99,24,12,8,39278.5,323,0,0,0,13-01-2025,2025-01,January
+DM0486,25-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,New Visitors,6437,320,5455.29,59,34,29,100725.07,463,0,0,0,25-05-2025,2025-05,May
+DM0487,11-04-2025,Email_Nurture,Email,Retention,Email Platform,East,Desktop,New Visitors,1943,114,195.61,6,5,3,24362.17,228,0,0,0,11-04-2025,2025-04,April
+DM0488,25-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Desktop,New Visitors,3289,75,6233.04,5,3,3,6064.38,211,0,0,0,25-04-2025,2025-04,April
+DM0489,10-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Returning Visitors,1364,NULL,2552.6,5,2,0,8189.54,139,0,1,0,10-02-2025,2025-02,February
+DM0490,07-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,High Intent,3558,120,1801.13,10,5,5,16134.32,238,0,0,0,07-01-2025,2025-01,January
+DM0491,10-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Lookalike,2503,83,1441.42,6,3,2,11958.41,174,0,0,0,10-03-2025,2025-03,March
+DM0492,21-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,Returning Visitors,4655,108,2720.62,3,1,1,2067.51,324,0,0,0,21-01-2025,2025-01,January
+DM0493,29-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,860,16,792.35,2,0,0,0,81,0,0,0,29-01-2025,2025-01,January
+DM0494,10-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,High Intent,1759,18,226.44,1,0,0,0,42,0,0,0,10-02-2025,2025-02,February
+DM0495,04-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,Returning Visitors,1296,33,1340.96,3,1,0,1999.92,140,0,0,0,04-06-2025,2025-06,June
+DM0496,12-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Mobile,New Visitors,9737,123,1374.55,1,0,0,0,1568,0,0,0,12-04-2025,2025-04,April
+DM0497,27-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Existing Customers,6267,268,618.81,18,12,9,51807.88,751,0,0,0,27-01-2025,2025-01,January
+DM0498,05-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Mobile,New Visitors,8300,148,15992.47,8,7,5,18297.56,577,0,0,0,05-03-2025,2025-03,March
+DM0499,29-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,Lookalike,2875,44,986.65,3,0,0,0,204,0,0,0,29-04-2025,2025-04,April
+DM0500,22-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Lookalike,2363,46,2907.23,7,4,1,17077.18,188,0,0,0,22-02-2025,2025-02,February
+DM0501,26-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,New Visitors,10701,212,3938.57,9,9,7,22949.99,700,0,0,0,26-06-2025,2025-06,June
+DM0502,08-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,Lookalike,5450,50,615.83,2,2,2,5396.22,127,0,0,0,08-03-2025,2025-03,March
+DM0503,27-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,New Visitors,2424,43,733.12,1,1,0,8234.04,167,0,0,0,27-03-2025,2025-03,March
+DM0504,30-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,New Visitors,941,64,129.23,3,3,3,11712.47,120,0,0,0,30-01-2025,2025-01,January
+DM0505,05-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,High Intent,3786,55,6547.71,8,8,7,19013.91,257,0,0,0,05-02-2025,2025-02,February
+DM0506,31-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,1449,34,1635.76,3,2,2,4716.46,161,0,0,0,31-05-2025,2025-05,May
+DM0507,24-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,7874,191,4369.95,11,3,1,10294.39,537,0,0,0,24-01-2025,2025-01,January
+DM0508,17-04-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Returning Visitors,3169,281,5106.97,34,14,11,56832.21,328,0,0,0,17-04-2025,2025-04,April
+DM0509,23-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,Returning Visitors,4850,52,408.87,1,0,0,0,772,0,0,0,23-02-2025,2025-02,February
+DM0510,15-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,6935,224,5475.48,7,7,4,19415.68,493,0,0,0,15-01-2025,2025-01,January
+DM0511,05-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,New Visitors,879,32,1064.86,3,3,2,13728.66,83,0,0,0,05-06-2025,2025-06,June
+DM0512,07-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,New Visitors,2980,61,10341.04,4,2,2,3719.22,196,0,0,0,07-03-2025,2025-03,March
+DM0513,27-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,1717,61,2906.47,8,8,7,28584,151,0,0,0,27-05-2025,2025-05,May
+DM0514,05-05-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,New Visitors,2002,195,475.55,6,6,5,25835.02,233,0,0,0,05-05-2025,2025-05,May
+DM0515,26-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Returning Visitors,2730,134,1855.68,11,11,9,31479.21,203,0,0,0,26-05-2025,2025-05,May
+DM0516,19-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Lookalike,2551,126,5763.66,12,4,3,12660,230,0,0,0,19-01-2025,2025-01,January
+DM0517,24-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Returning Visitors,1458,130,3881.2,20,11,7,29073.94,164,0,0,0,24-01-2025,2025-01,January
+DM0518,19-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Lookalike,2975,67,929.6,9,9,4,33004.31,220,0,0,0,19-01-2025,2025-01,January
+DM0519,13-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,High Intent,1360,85,3045,7,7,5,30964.54,114,0,0,0,13-01-2025,2025-01,January
+DM0520,01-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Desktop,Returning Visitors,6132,79,812.03,3,0,0,0,994,0,0,0,01-02-2025,2025-02,February
+DM0521,07-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,1696,103,5658.38,5,4,3,12226,165,0,0,0,07-04-2025,2025-04,April
+DM0522,13-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Returning Visitors,1349,113,1899.73,25,12,8,49013.36,124,0,0,0,13-03-2025,2025-03,March
+DM0523,01-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,Returning Visitors,14899,217,1713.18,3,0,0,0,2374,0,0,0,01-04-2025,2025-04,April
+DM0524,02-05-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,Existing Customers,1878,106,202.03,8,4,4,14988.65,198,0,0,0,02-05-2025,2025-05,May
+DM0525,10-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,New Visitors,2181,81,4500.76,7,2,1,2956.11,230,0,0,0,10-05-2025,2025-05,May
+DM0526,28-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Desktop,Lookalike,11820,120,1081.71,5,5,3,12223.58,302,0,0,0,28-05-2025,2025-05,May
+DM0527,07-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,High Intent,599,20,816.54,0,0,0,0,59,0,0,0,07-02-2025,2025-02,February
+DM0528,11-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,932,35,1561.22,6,4,3,14255.28,80,0,0,0,11-05-2025,2025-05,May
+DM0529,05-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Desktop,High Intent,11843,200,29567.39,28,19,19,62613.91,801,0,0,0,05-04-2025,2025-04,April
+DM0530,08-05-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,New Visitors,2883,186,1726.64,27,13,10,55239.96,270,0,0,0,08-05-2025,2025-05,May
+DM0531,01-04-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,New Visitors,1403,134,2545.27,25,15,12,50569.82,137,0,0,0,01-04-2025,2025-04,April
+DM0532,05-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,New Visitors,6578,107,779.24,3,1,1,5099.23,1056,0,0,0,05-05-2025,2025-05,May
+DM0533,17-01-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Existing Customers,1286,84,1998.95,18,9,6,30603.17,132,0,0,0,17-01-2025,2025-01,January
+DM0534,04-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,New Visitors,11631,86,776.27,0,0,0,0,1908,0,0,0,04-05-2025,2025-05,May
+DM0535,04-05-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,New Visitors,2115,189,4575.36,27,9,8,25668.66,212,0,0,0,04-05-2025,2025-05,May
+DM0536,03-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,5843,105,1956.28,5,5,3,16345.44,364,0,0,0,03-02-2025,2025-02,February
+DM0537,13-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,Lookalike,2393,42,715.72,1,1,0,2101,167,0,0,0,13-02-2025,2025-02,February
+DM0538,19-05-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,2230,256,5363.45,27,15,9,50853.02,213,0,0,0,19-05-2025,2025-05,May
+DM0539,30-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,1990,72,3350.48,6,4,4,10559.06,201,0,0,0,30-03-2025,2025-03,March
+DM0540,02-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,Returning Visitors,15203,188,1159.65,4,3,2,5451.58,2355,0,0,0,02-02-2025,2025-02,February
+DM0541,17-02-2025,Email_Nurture,Email,Retention,Email Platform,East,Desktop,Lookalike,3641,341,639.83,17,13,9,57577.64,391,0,0,0,17-02-2025,2025-02,February
+DM0542,11-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,New Visitors,19510,118,1178.14,3,3,2,7035.13,3124,0,0,0,11-06-2025,2025-06,June
+DM0543,11-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,High Intent,8358,176,4382.41,1,1,1,8168.1,556,0,0,0,11-04-2025,2025-04,April
+DM0544,02-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,High Intent,5209,58,608.11,2,2,1,2752.13,130,0,0,0,02-05-2025,2025-05,May
+DM0545,06-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,New Visitors,9522,170,1274.15,2,1,0,2265.03,1540,0,0,0,06-03-2025,2025-03,March
+DM0546,12-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Returning Visitors,7126,137,15929.21,10,4,3,9041.9,519,0,0,0,12-01-2025,2025-01,January
+DM0547,02-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,New Visitors,7418,184,13197.61,25,10,7,38787.25,523,0,0,0,02-02-2025,2025-02,February
+DM0548,24-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Existing Customers,2012,149,2986.87,44,20,11,67789.9,192,0,0,0,24-03-2025,2025-03,March
+DM0549,22-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,Returning Visitors,7412,112,807.11,2,1,0,3531.21,1198,0,0,0,22-01-2025,2025-01,January
+DM0550,03-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,476,38,790.17,9,2,1,4051.25,53,0,0,0,03-02-2025,2025-02,February
+DM0551,27-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,Returning Visitors,7251,151,17664.2,12,10,6,24407.07,464,0,0,0,27-02-2025,2025-02,February
+DM0552,22-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,Returning Visitors,1534,76,3813.8,5,5,4,20147.36,146,0,0,0,22-05-2025,2025-05,May
+DM0553,28-04-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Returning Visitors,1878,173,3415.46,29,19,12,86363.3,183,0,0,0,28-04-2025,2025-04,April
+DM0554,24-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,New Visitors,2439,233,3466.12,41,21,15,86791.3,246,0,0,0,24-05-2025,2025-05,May
+DM0555,29-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,Lookalike,2122,87,5665.74,9,3,2,8193.64,201,0,0,0,29-01-2025,2025-01,January
+DM0556,02-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,High Intent,11607,75,559.7,1,1,1,2819.23,1872,0,0,0,02-06-2025,2025-06,June
+DM0557,23-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,New Visitors,4593,52,444.92,3,3,1,4918.53,712,0,0,0,23-03-2025,2025-03,March
+DM0558,21-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,New Visitors,3014,47,1160.33,2,0,0,0,207,0,0,0,21-04-2025,2025-04,April
+DM0559,07-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,New Visitors,5910,228,2852.62,31,15,9,48080.27,401,0,0,0,07-06-2025,2025-06,June
+DM0560,11-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Existing Customers,968,55,2957.89,7,2,1,6926.75,100,0,0,0,11-06-2025,2025-06,June
+DM0561,06-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,High Intent,1885,44,751.92,2,1,0,3153.93,135,0,0,0,06-01-2025,2025-01,January
+DM0562,07-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,New Visitors,8991,75,895.38,4,4,3,10872.36,233,0,0,0,07-05-2025,2025-05,May
+DM0563,25-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,Lookalike,33126,568,4670.35,15,6,5,17180.07,5351,0,0,0,25-05-2025,2025-05,May
+DM0564,10-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Lookalike,896,59,932.02,10,5,3,17020.92,93,0,0,0,10-06-2025,2025-06,June
+DM0565,30-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,New Visitors,3754,179,2487.49,22,15,11,42982.69,255,0,0,0,30-01-2025,2025-01,January
+DM0566,04-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,Returning Visitors,9952,115,1010.14,2,2,1,2599.39,1578,0,0,0,04-06-2025,2025-06,June
+DM0567,03-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,Existing Customers,3163,192,9189.64,26,6,3,14896.16,291,0,0,0,03-03-2025,2025-03,March
+DM0568,23-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Tablet,New Visitors,9211,76,745.34,3,3,2,7530.06,236,0,0,0,23-01-2025,2025-01,January
+DM0569,19-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,6000,732,22469.44,140,78,64,282937.3,632,0,0,0,19-01-2025,2025-01,January
+DM0570,03-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,Lookalike,3038,101,3809.87,8,8,5,26593.71,320,0,0,0,03-04-2025,2025-04,April
+DM0571,29-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,New Visitors,6707,52,493.17,0,0,0,0,158,0,0,0,29-06-2025,2025-06,June
+DM0572,03-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Returning Visitors,2214,91,4538.33,6,2,1,16332.75,217,0,0,0,03-02-2025,2025-02,February
+DM0573,09-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,1094,53,2033.17,7,5,4,11170.98,93,0,0,0,09-03-2025,2025-03,March
+DM0574,28-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,New Visitors,3398,67,5965.18,9,3,1,11326.95,223,0,0,0,28-03-2025,2025-03,March
+DM0575,25-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Returning Visitors,909,46,1814.91,8,5,3,16679.88,82,0,0,0,25-05-2025,2025-05,May
+DM0576,24-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Existing Customers,2282,289,4775.81,59,33,28,125630.54,217,0,0,0,24-01-2025,2025-01,January
+DM0577,02-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,New Visitors,3529,61,1075.86,5,4,4,11494.5,239,0,0,0,02-01-2025,2025-01,January
+DM0578,16-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,High Intent,2623,214,3728.73,27,15,11,51492.9,270,0,0,0,16-01-2025,2025-01,January
+DM0579,27-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Desktop,New Visitors,6213,33,352.13,1,0,0,0,153,0,0,0,27-03-2025,2025-03,March
+DM0580,16-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,Returning Visitors,1223,69,2778.91,3,3,3,7450.42,120,0,0,0,16-05-2025,2025-05,May
+DM0581,10-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,New Visitors,3035,30,3080.8,2,2,2,6317.2,218,0,0,0,10-02-2025,2025-02,February
+DM0582,05-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,Returning Visitors,2743,79,1495.36,9,3,2,9416.09,206,0,0,0,05-02-2025,2025-02,February
+DM0583,28-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Returning Visitors,4645,157,1850.19,21,5,4,23531.66,359,0,0,0,28-03-2025,2025-03,March
+DM0584,24-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Desktop,New Visitors,2194,26,195.15,4,4,1,12952.34,64,0,0,0,24-01-2025,2025-01,January
+DM0585,01-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,915,53,2483.59,5,3,1,15503.19,87,0,0,0,01-05-2025,2025-05,May
+DM0586,05-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,Existing Customers,13406,154,1279.84,1,1,1,1359.18,2202,0,0,0,05-06-2025,2025-06,June
+DM0587,09-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Tablet,New Visitors,2387,47,1230.64,4,0,0,0,161,0,0,0,09-05-2025,2025-05,May
+DM0588,24-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,New Visitors,1574,70,1256.4,4,1,1,4521.08,104,0,0,0,24-05-2025,2025-05,May
+DM0589,16-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,New Visitors,2741,79,1364.43,8,7,4,22491.15,202,0,0,0,16-03-2025,2025-03,March
+DM0590,22-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,Existing Customers,4393,54,707.97,3,3,3,12328.07,104,0,0,0,22-05-2025,2025-05,May
+DM0591,10-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Lookalike,6440,501,14057.27,76,64,54,228301.08,651,0,0,0,10-03-2025,2025-03,March
+DM0592,29-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Mobile,Lookalike,9681,57,467.49,0,0,0,0,1582,0,0,0,29-04-2025,2025-04,April
+DM0593,08-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,New Visitors,5185,59,730.09,1,1,1,997.52,787,0,0,0,08-01-2025,2025-01,January
+DM0594,22-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,High Intent,3543,105,4836.41,10,3,2,7144.32,391,0,0,0,22-03-2025,2025-03,March
+DM0595,08-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,2744,169,2612.19,13,7,5,34729.61,241,0,0,0,08-03-2025,2025-03,March
+DM0596,11-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Tablet,Returning Visitors,3879,93,1798.72,4,1,1,2825.14,271,0,0,0,11-03-2025,2025-03,March
+DM0597,01-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,High Intent,5902,237,19337.77,23,14,8,48183.41,416,0,0,0,01-04-2025,2025-04,April
+DM0598,25-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,Lookalike,1657,87,5546.34,9,4,0,11174.68,161,0,0,0,25-06-2025,2025-06,June
+DM0599,28-05-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,Returning Visitors,5178,132,11729.63,21,9,8,31473.68,371,0,0,0,28-05-2025,2025-05,May
+DM0600,22-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,High Intent,2643,173,2248.94,22,8,6,34156.9,249,0,0,0,22-02-2025,2025-02,February
+DM0601,09-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,5083,53,1957.11,1,0,0,0,368,0,0,0,09-01-2025,2025-01,January
+DM0602,22-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,New Visitors,7394,157,9804.31,20,8,8,28715.24,539,0,0,0,22-03-2025,2025-03,March
+DM0603,02-06-2025,Email_Nurture,Email,Retention,Email Platform,East,Desktop,New Visitors,2971,256,459.29,14,7,5,30775.09,335,0,0,0,02-06-2025,2025-06,June
+DM0604,20-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,New Visitors,3830,396,6793.3,58,31,26,108390.96,386,0,0,0,20-03-2025,2025-03,March
+DM0605,29-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Lookalike,6040,115,1516.79,12,5,3,15350.74,398,0,0,0,29-01-2025,2025-01,January
+DM0606,06-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,Lookalike,2355,102,2663.64,8,6,5,26448.66,248,0,0,0,06-03-2025,2025-03,March
+DM0607,06-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Existing Customers,1384,53,1415.96,7,0,0,0,154,0,0,0,06-02-2025,2025-02,February
+DM0608,03-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,New Visitors,4215,36,797.32,2,0,0,0,236,0,0,0,03-03-2025,2025-03,March
+DM0609,23-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Desktop,Lookalike,2588,56,858.2,6,5,5,10715.32,180,0,0,0,23-06-2025,2025-06,June
+DM0610,05-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,High Intent,4931,107,2153.85,2,2,2,4550.25,358,0,0,0,05-06-2025,2025-06,June
+DM0611,15-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Desktop,New Visitors,3579,71,6392.93,7,4,1,9697.44,247,0,0,0,15-04-2025,2025-04,April
+DM0612,21-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,Lookalike,4240,174,2568.21,23,11,6,46496.34,322,0,0,0,21-06-2025,2025-06,June
+DM0613,24-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,1688,49,2594.36,3,1,1,5551.1,179,0,0,0,24-02-2025,2025-02,February
+DM0614,18-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Desktop,New Visitors,12351,108,1074.4,4,4,4,15051.63,300,0,0,0,18-03-2025,2025-03,March
+DM0615,11-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Returning Visitors,2274,81,2688.98,18,7,4,30100.52,221,0,0,0,11-03-2025,2025-03,March
+DM0616,25-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Tablet,High Intent,1959,92,3977.46,11,2,1,7574.89,203,0,0,0,25-04-2025,2025-04,April
+DM0617,11-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,3192,156,5036.05,18,6,5,23498.96,336,0,0,0,11-01-2025,2025-01,January
+DM0618,03-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,New Visitors,6803,70,1032.73,4,4,2,12002,164,0,0,0,03-03-2025,2025-03,March
+DM0619,25-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,1174,48,1542.46,2,2,2,7890.28,107,0,0,0,25-05-2025,2025-05,May
+DM0620,13-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,Returning Visitors,8549,137,3191.4,15,7,6,20500.54,575,0,0,0,13-02-2025,2025-02,February
+DM0621,03-01-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,New Visitors,1972,196,4393.77,14,13,11,49049.66,184,0,0,0,03-01-2025,2025-01,January
+DM0622,23-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Existing Customers,1805,52,2706.7,8,4,3,8727.02,174,0,0,0,23-04-2025,2025-04,April
+DM0623,29-05-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Existing Customers,1048,70,1323.27,18,13,11,46748.77,95,0,0,0,29-05-2025,2025-05,May
+DM0624,21-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Lookalike,5755,143,16442.02,29,10,9,29534.46,396,0,0,0,21-06-2025,2025-06,June
+DM0625,16-06-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,New Visitors,626,46,113.17,8,4,2,15260.67,71,0,0,0,16-06-2025,2025-06,June
+DM0626,09-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,New Visitors,7417,81,672.81,4,4,2,14447.56,195,0,0,0,09-05-2025,2025-05,May
+DM0627,07-06-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,High Intent,950,48,856,6,5,4,17399.8,99,0,0,0,07-06-2025,2025-06,June
+DM0628,30-06-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,New Visitors,2223,109,211.91,6,2,1,5963.35,243,0,0,0,30-06-2025,2025-06,June
+DM0629,04-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Tablet,Lookalike,6220,50,811.79,2,1,0,3460.91,167,0,0,0,04-04-2025,2025-04,April
+DM0630,01-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,Lookalike,6497,78,879.52,3,0,0,0,175,0,0,0,01-01-2025,2025-01,January
+DM0631,05-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,New Visitors,7735,220,18030.38,20,16,9,46420.77,538,0,0,0,05-01-2025,2025-01,January
+DM0632,04-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,High Intent,13279,163,1745.19,0,0,0,0,2104,0,0,0,04-04-2025,2025-04,April
+DM0633,14-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,3538,52,754.77,1,0,0,0,268,0,0,0,14-01-2025,2025-01,January
+DM0634,16-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,Existing Customers,12425,172,2199.11,3,1,1,1019.73,2035,0,0,0,16-03-2025,2025-03,March
+DM0635,13-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Returning Visitors,2536,174,8819.2,16,10,8,56844.14,241,0,0,0,13-01-2025,2025-01,January
+DM0636,10-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Lookalike,4217,76,1826.64,5,1,1,2407.99,280,0,0,0,10-02-2025,2025-02,February
+DM0637,01-01-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,Existing Customers,1455,59,106.53,7,7,4,37048.38,174,0,0,0,01-01-2025,2025-01,January
+DM0638,22-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Tablet,Lookalike,3514,187,3333.59,9,4,4,11313.14,250,0,0,0,22-03-2025,2025-03,March
+DM0639,16-06-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Returning Visitors,1323,67,100.91,9,3,3,11639.58,176,0,0,0,16-06-2025,2025-06,June
+DM0640,30-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,New Visitors,3721,127,16062.83,16,6,3,19160.42,257,0,0,0,30-04-2025,2025-04,April
+DM0641,24-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,Lookalike,3782,41,441.03,2,1,1,2608.53,85,0,0,0,24-02-2025,2025-02,February
+DM0642,18-05-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Mobile,New Visitors,9314,122,17549.34,17,13,12,46743.12,665,0,0,0,18-05-2025,2025-05,May
+DM0643,07-03-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,New Visitors,5418,90,150.78,10,6,5,27437.9,648,0,0,0,07-03-2025,2025-03,March
+DM0644,06-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Lookalike,6133,143,5396.56,5,1,1,14276.79,436,0,0,0,06-04-2025,2025-04,April
+DM0645,02-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,New Visitors,6589,45,705.61,1,0,0,0,164,0,0,0,02-01-2025,2025-01,January
+DM0646,11-06-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,New Visitors,2723,233,479.6,28,13,7,43543.34,331,0,0,0,11-06-2025,2025-06,June
+DM0647,31-01-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Desktop,Returning Visitors,1408,139,1775.98,22,14,11,72408.56,145,0,0,0,31-01-2025,2025-01,January
+DM0648,24-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,High Intent,1920,59,2064.81,4,4,4,22758.55,183,0,0,0,24-03-2025,2025-03,March
+DM0649,11-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,1282,61,2607.31,8,8,6,28661.05,124,0,0,0,11-04-2025,2025-04,April
+DM0650,07-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,High Intent,2635,27,501.89,0,0,0,0,182,0,0,0,07-06-2025,2025-06,June
+DM0651,20-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Mobile,Returning Visitors,8729,120,1069,4,0,0,0,1417,0,0,0,20-06-2025,2025-06,June
+DM0652,08-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,1652,53,2180.2,9,1,1,3440.49,156,0,0,0,08-04-2025,2025-04,April
+DM0653,23-03-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,Lookalike,2856,193,401.96,21,21,17,84372.18,359,0,0,0,23-03-2025,2025-03,March
+DM0654,03-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,Existing Customers,3491,357,6172.81,84,48,37,183111.31,357,0,0,0,03-02-2025,2025-02,February
+DM0655,13-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Desktop,Returning Visitors,5524,94,7413.23,6,6,3,27821.14,402,0,0,0,13-03-2025,2025-03,March
+DM0656,21-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Returning Visitors,1482,163,3435.55,10,6,5,30886.72,154,0,0,0,21-06-2025,2025-06,June
+DM0657,28-01-2025,Email_Nurture,Email,Retention,Email Platform,North,Tablet,Returning Visitors,2741,105,209.94,10,8,8,22100.44,333,0,0,0,28-01-2025,2025-01,January
+DM0658,02-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,New Visitors,1933,93,3025.53,12,5,4,18285.9,185,0,0,0,02-03-2025,2025-03,March
+DM0659,12-06-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Tablet,New Visitors,2397,151,2138.5,25,13,8,39089.22,231,0,0,0,12-06-2025,2025-06,June
+DM0660,14-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,Lookalike,2681,76,1319.76,7,0,0,0,194,0,0,0,14-05-2025,2025-05,May
+DM0661,27-06-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Lookalike,1346,53,970.77,9,1,1,2315.03,145,0,0,0,27-06-2025,2025-06,June
+DM0662,16-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,Returning Visitors,9130,157,2825.18,7,0,0,0,658,0,0,0,16-06-2025,2025-06,June
+DM0663,24-02-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Desktop,Lookalike,2623,321,6190.09,78,47,35,172768.54,268,0,0,0,24-02-2025,2025-02,February
+DM0664,23-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,New Visitors,5240,78,2525.4,4,4,3,16622.35,374,0,0,0,23-04-2025,2025-04,April
+DM0665,28-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Desktop,High Intent,4534,186,2195.19,24,11,9,38725.42,320,0,0,0,28-02-2025,2025-02,February
+DM0666,13-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,New Visitors,1807,21,1695.86,2,2,1,8415.7,148,0,0,0,13-04-2025,2025-04,April
+DM0667,18-02-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,1366,137,3102.02,19,9,8,29406.93,156,0,0,0,18-02-2025,2025-02,February
+DM0668,01-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Returning Visitors,1605,127,2220.26,36,16,12,51725.66,151,0,0,0,01-03-2025,2025-03,March
+DM0669,17-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Lookalike,1784,99,5257.04,7,5,4,19800.9,188,0,0,0,17-04-2025,2025-04,April
+DM0670,25-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,New Visitors,12314,192,5378.42,6,6,4,16990.23,810,0,0,0,25-06-2025,2025-06,June
+DM0671,13-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Lookalike,1877,103,4292.52,16,8,7,46492.5,200,0,0,0,13-06-2025,2025-06,June
+DM0672,03-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Lookalike,2662,66,7690.86,7,3,1,9899.23,207,0,0,0,03-02-2025,2025-02,February
+DM0673,22-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Desktop,High Intent,11345,111,1263.83,5,2,2,3304.43,294,0,0,0,22-01-2025,2025-01,January
+DM0674,05-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,High Intent,8815,76,892.47,3,0,0,0,252,0,0,0,05-01-2025,2025-01,January
+DM0675,09-04-2025,Email_Nurture,Email,Retention,Email Platform,West,Desktop,Lookalike,2320,130,239.69,12,9,6,37064.19,269,0,0,0,09-04-2025,2025-04,April
+DM0676,11-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,High Intent,2755,71,1292.34,0,0,0,0,193,0,0,0,11-01-2025,2025-01,January
+DM0677,06-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,Returning Visitors,4377,100,2362.35,1,0,0,0,303,0,0,0,06-01-2025,2025-01,January
+DM0678,07-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,New Visitors,1534,67,867.64,8,2,2,5655.24,109,0,0,0,07-02-2025,2025-02,February
+DM0679,28-05-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Desktop,Lookalike,3749,75,8731.56,9,4,2,16090.17,264,0,0,0,28-05-2025,2025-05,May
+DM0680,03-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,Returning Visitors,6027,53,488.22,2,0,0,0,128,0,0,0,03-06-2025,2025-06,June
+DM0681,27-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Returning Visitors,2253,151,2028.76,35,22,14,93456.89,220,0,0,0,27-06-2025,2025-06,June
+DM0682,01-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,New Visitors,1688,88,3023.73,9,7,5,24409.17,174,0,0,0,01-03-2025,2025-03,March
+DM0683,29-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Lookalike,5053,97,1528.45,6,6,2,14650.94,376,0,0,0,29-05-2025,2025-05,May
+DM0684,02-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Tablet,Returning Visitors,2482,89,3647.54,5,5,4,21310.51,264,0,0,0,02-01-2025,2025-01,January
+DM0685,07-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Tablet,New Visitors,1052,75,2696.99,7,2,2,8562.42,107,0,0,0,07-04-2025,2025-04,April
+DM0686,02-01-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,Lookalike,1211,88,188.06,9,9,6,44083.5,145,0,0,0,02-01-2025,2025-01,January
+DM0687,07-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,Lookalike,3185,33,274.11,1,1,1,2602.09,80,0,0,0,07-01-2025,2025-01,January
+DM0688,19-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,935,52,2207.66,7,3,1,10280.08,90,0,0,0,19-06-2025,2025-06,June
+DM0689,02-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,New Visitors,5941,216,4467.79,27,10,9,30162.02,422,0,0,0,02-05-2025,2025-05,May
+DM0690,19-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,High Intent,2925,287,5689.11,46,32,22,109107.85,249,0,0,0,19-01-2025,2025-01,January
+DM0691,21-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,5969,201,2616.44,21,11,7,48400.68,416,0,0,0,21-04-2025,2025-04,April
+DM0692,17-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,Lookalike,14585,210,2201.45,3,2,1,4969.29,2410,0,0,0,17-04-2025,2025-04,April
+DM0693,05-05-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Returning Visitors,2993,256,572.97,33,17,10,61599.31,385,0,0,0,05-05-2025,2025-05,May
+DM0694,11-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,2090,137,4881.2,20,4,4,17768.07,218,0,0,0,11-04-2025,2025-04,April
+DM0695,25-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,New Visitors,8494,64,463.14,4,2,1,4994.86,218,0,0,0,25-02-2025,2025-02,February
+DM0696,09-03-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,Returning Visitors,1484,128,310.37,7,4,2,20199.59,174,0,0,0,09-03-2025,2025-03,March
+DM0697,23-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Tablet,New Visitors,2517,89,1639.53,19,8,5,18630.22,187,0,0,0,23-03-2025,2025-03,March
+DM0698,14-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,New Visitors,3913,236,10513.28,34,26,22,112816.98,363,0,0,0,14-06-2025,2025-06,June
+DM0699,06-03-2025,Email_Nurture,Email,Retention,Email Platform,South,Tablet,Returning Visitors,3144,146,244.33,13,5,4,18694.19,369,0,0,0,06-03-2025,2025-03,March
+DM0700,19-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Tablet,High Intent,2886,96,1429.75,19,7,3,19631.48,210,0,0,0,19-05-2025,2025-05,May
+DM0701,05-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,High Intent,3338,65,1361.49,3,2,1,3303.35,225,0,0,0,05-01-2025,2025-01,January
+DM0702,22-02-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,Returning Visitors,3264,316,4346.34,39,20,12,74456.3,327,0,0,0,22-02-2025,2025-02,February
+DM0703,09-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,New Visitors,2423,69,1346.84,10,10,4,36889.61,153,0,0,0,09-02-2025,2025-02,February
+DM0704,28-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,New Visitors,7150,94,7170.42,18,4,3,9919.35,514,0,0,0,28-01-2025,2025-01,January
+DM0705,01-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,Existing Customers,8529,60,1034.91,2,0,0,0,229,0,0,0,01-04-2025,2025-04,April
+DM0706,25-05-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,2611,258,3746.35,63,46,35,160862.74,258,0,0,0,25-05-2025,2025-05,May
+DM0707,17-06-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Lookalike,3517,242,4625.34,63,31,23,123198.43,344,0,0,0,17-06-2025,2025-06,June
+DM0708,10-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,Returning Visitors,5453,50,498.13,0,0,0,0,882,0,0,0,10-02-2025,2025-02,February
+DM0709,13-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,1872,89,4316.66,9,4,4,17274.29,189,0,0,0,13-01-2025,2025-01,January
+DM0710,04-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Lookalike,1939,55,3235.05,9,6,5,22728.78,189,0,0,0,04-02-2025,2025-02,February
+DM0711,25-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Tablet,Lookalike,5719,116,2395.48,5,3,3,15920.11,395,0,0,0,25-06-2025,2025-06,June
+DM0712,09-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Lookalike,981,66,1001.05,14,7,7,23099.94,98,0,0,0,09-02-2025,2025-02,February
+DM0713,30-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,Existing Customers,5433,62,720.3,3,0,0,0,119,0,0,0,30-01-2025,2025-01,January
+DM0714,29-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,New Visitors,11486,148,1227.85,2,2,2,2661.08,1761,0,0,0,29-01-2025,2025-01,January
+DM0715,30-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Returning Visitors,2101,143,5353.48,20,15,13,65778.81,213,0,0,0,30-01-2025,2025-01,January
+DM0716,28-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,Existing Customers,21170,237,1573.59,4,4,2,12532.84,3371,0,0,0,28-05-2025,2025-05,May
+DM0717,16-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Tablet,Existing Customers,14357,150,1083.93,0,0,0,0,2277,0,0,0,16-06-2025,2025-06,June
+DM0718,10-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,High Intent,1881,62,2279.5,5,2,2,9135.05,181,0,0,0,10-06-2025,2025-06,June
+DM0719,14-06-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,High Intent,1640,185,3516.73,26,13,9,44706.22,162,0,0,0,14-06-2025,2025-06,June
+DM0720,27-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,Lookalike,2948,98,1226.8,10,4,4,8022.86,209,0,0,0,27-01-2025,2025-01,January
+DM0721,12-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,Returning Visitors,3029,45,888.22,1,1,0,2895.55,213,0,0,0,12-04-2025,2025-04,April
+DM0722,27-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Returning Visitors,739,61,677.68,14,5,4,15897.22,79,0,0,0,27-03-2025,2025-03,March
+DM0723,22-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Returning Visitors,4382,90,6959.32,13,9,8,27876.68,295,0,0,0,22-01-2025,2025-01,January
+DM0724,14-05-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,Lookalike,2194,110,173.03,10,9,5,28458.03,278,0,0,0,14-05-2025,2025-05,May
+DM0725,21-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Mobile,New Visitors,16292,384,44052.01,17,10,8,31044.41,1139,0,0,0,21-04-2025,2025-04,April
+DM0726,10-05-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,Returning Visitors,2195,231,5352.1,50,25,19,85527.96,228,0,0,0,10-05-2025,2025-05,May
+DM0727,23-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Desktop,Existing Customers,8819,94,797.7,0,0,0,0,1442,0,0,0,23-01-2025,2025-01,January
+DM0728,05-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,547,34,614.89,6,6,3,22746.51,49,0,0,0,05-02-2025,2025-02,February
+DM0729,13-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Returning Visitors,3517,85,8401.27,9,6,5,19843.83,267,0,0,0,13-06-2025,2025-06,June
+DM0730,24-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,High Intent,11048,139,739.07,4,1,1,2232.53,1776,0,0,0,24-03-2025,2025-03,March
+DM0731,27-02-2025,Email_Nurture,Email,Retention,Email Platform,West,Tablet,Lookalike,3362,251,756.14,31,10,7,37973.08,380,0,0,0,27-02-2025,2025-02,February
+DM0732,20-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Existing Customers,761,28,1427.64,2,2,2,13939.17,81,0,0,0,20-02-2025,2025-02,February
+DM0733,25-03-2025,Email_Nurture,Email,Retention,Email Platform,West,Desktop,Returning Visitors,2308,185,296.38,9,7,7,23863.77,266,0,0,0,25-03-2025,2025-03,March
+DM0734,06-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Mobile,New Visitors,8058,132,1315.84,2,2,2,7887.09,1296,0,0,0,06-01-2025,2025-01,January
+DM0735,05-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Returning Visitors,4640,170,3577.51,20,12,9,31569.58,313,0,0,0,05-02-2025,2025-02,February
+DM0736,19-05-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,Returning Visitors,1543,62,123.36,5,1,0,3957.84,200,0,0,0,19-05-2025,2025-05,May
+DM0737,14-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Lookalike,3010,82,1635.4,6,6,4,16532.61,199,0,0,0,14-06-2025,2025-06,June
+DM0738,14-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,High Intent,1287,137,2573.54,21,14,9,69177.72,123,0,0,0,14-03-2025,2025-03,March
+DM0739,04-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,High Intent,2512,95,3637.72,7,5,3,17670.99,230,0,0,0,04-05-2025,2025-05,May
+DM0740,05-03-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Returning Visitors,3778,237,637.84,20,14,11,55404.49,467,0,0,0,05-03-2025,2025-03,March
+DM0741,17-04-2025,Email_Nurture,Email,Retention,Email Platform,West,Tablet,Returning Visitors,1420,85,184.86,6,6,4,21087.42,164,0,0,0,17-04-2025,2025-04,April
+DM0742,13-05-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Lookalike,3359,64,6133.56,9,4,3,15437.82,243,0,0,0,13-05-2025,2025-05,May
+DM0743,22-02-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,New Visitors,3860,343,786.15,33,14,7,53020.9,459,0,0,0,22-02-2025,2025-02,February
+DM0744,25-06-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,New Visitors,1344,85,190.39,6,6,5,18019.39,169,0,0,0,25-06-2025,2025-06,June
+DM0745,30-05-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,Lookalike,2789,219,532.52,20,13,7,53387.03,322,0,0,0,30-05-2025,2025-05,May
+DM0746,03-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Desktop,New Visitors,3818,144,11674.07,33,20,15,56096.95,251,0,0,0,03-03-2025,2025-03,March
+DM0747,30-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,Returning Visitors,2805,57,1128.37,4,1,1,2659.45,200,0,0,0,30-04-2025,2025-04,April
+DM0748,20-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Lookalike,2156,123,2536.87,22,14,9,50665.09,226,0,0,0,20-02-2025,2025-02,February
+DM0749,02-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,New Visitors,2763,127,7833.62,9,5,1,19511.45,270,0,0,0,02-01-2025,2025-01,January
+DM0750,21-02-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,Returning Visitors,4078,301,468.56,18,10,9,43298.63,517,0,0,0,21-02-2025,2025-02,February
+DM0751,23-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Mobile,Lookalike,5423,121,12450.91,12,8,6,14073.1,354,0,0,0,23-03-2025,2025-03,March
+DM0752,13-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Returning Visitors,5050,95,1210.46,2,1,1,5820.99,345,0,0,0,13-04-2025,2025-04,April
+DM0753,04-05-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,New Visitors,1322,114,1490.82,12,7,5,13687.32,145,0,0,0,04-05-2025,2025-05,May
+DM0754,24-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Returning Visitors,5005,54,5516.02,6,2,1,8849.39,343,0,0,0,24-06-2025,2025-06,June
+DM0755,14-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Returning Visitors,2548,79,3755.71,6,4,0,11071.38,246,0,0,0,14-06-2025,2025-06,June
+DM0756,30-01-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,Lookalike,2214,221,3116.45,24,15,9,60184.95,221,0,0,0,30-01-2025,2025-01,January
+DM0757,01-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,High Intent,1996,82,4058.5,10,5,3,18782.03,202,0,0,0,01-04-2025,2025-04,April
+DM0758,24-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,New Visitors,3392,81,1353.77,5,1,1,4326.14,212,0,0,0,24-03-2025,2025-03,March
+DM0759,18-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,New Visitors,2522,234,2815.28,30,20,13,71202.29,242,0,0,0,18-01-2025,2025-01,January
+DM0760,22-03-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,New Visitors,1578,126,2669.19,16,6,4,25741.18,147,0,0,0,22-03-2025,2025-03,March
+DM0761,22-01-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,Lookalike,3487,138,289.05,18,12,7,54371.34,404,0,0,0,22-01-2025,2025-01,January
+DM0762,29-05-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Tablet,Returning Visitors,2504,245,6209.31,42,25,19,76599.4,236,0,0,0,29-05-2025,2025-05,May
+DM0763,09-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,Existing Customers,6196,279,5682.31,44,15,8,43314.95,444,0,0,0,09-03-2025,2025-03,March
+DM0764,28-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Tablet,Existing Customers,1958,65,3110.91,9,5,3,21750.74,210,0,0,0,28-03-2025,2025-03,March
+DM0765,08-02-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,Existing Customers,1364,103,2080.39,17,7,6,21427.29,131,0,0,0,08-02-2025,2025-02,February
+DM0766,09-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,Lookalike,6876,125,3167.25,2,1,1,1200.3,473,0,0,0,09-05-2025,2025-05,May
+DM0767,04-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,New Visitors,5696,166,15080.22,12,12,9,36718.56,374,0,0,0,04-03-2025,2025-03,March
+DM0768,27-01-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,Existing Customers,4873,348,1122.53,22,17,13,59437.27,598,0,0,0,27-01-2025,2025-01,January
+DM0769,26-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,High Intent,1089,76,1417.53,9,2,2,8461.68,119,0,0,0,26-01-2025,2025-01,January
+DM0770,26-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Desktop,Returning Visitors,8295,145,2437.71,22,10,9,28744.01,569,0,0,0,26-04-2025,2025-04,April
+DM0771,09-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,3187,132,4535.81,12,8,4,26851.06,326,0,0,0,09-05-2025,2025-05,May
+DM0772,02-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,High Intent,4582,38,431.53,0,0,0,0,101,0,0,0,02-04-2025,2025-04,April
+DM0773,27-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Desktop,New Visitors,10674,143,1192.74,1,1,0,817.92,1724,0,0,0,27-05-2025,2025-05,May
+DM0774,15-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,2029,55,3291.91,3,2,2,5314.78,195,0,0,0,15-02-2025,2025-02,February
+DM0775,31-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Desktop,New Visitors,6481,246,5205.29,50,19,11,60351.75,457,0,0,0,31-05-2025,2025-05,May
+DM0776,16-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Returning Visitors,801,23,614.79,3,3,1,7651.38,70,0,0,0,16-03-2025,2025-03,March
+DM0777,04-01-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,New Visitors,1125,57,91.88,4,1,0,4059.76,124,0,0,0,04-01-2025,2025-01,January
+DM0778,18-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,High Intent,4574,69,586.67,1,1,1,3060.66,750,0,0,0,18-05-2025,2025-05,May
+DM0779,19-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,High Intent,3376,159,2510.32,31,10,9,23246.13,235,0,0,0,19-05-2025,2025-05,May
+DM0780,24-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,New Visitors,2942,34,830.97,6,1,0,3278.6,227,0,0,0,24-04-2025,2025-04,April
+DM0781,16-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Lookalike,4337,102,1815.2,2,2,2,2414.33,311,0,0,0,16-02-2025,2025-02,February
+DM0782,06-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Tablet,New Visitors,8227,316,4236.76,66,32,24,116478.32,616,0,0,0,06-02-2025,2025-02,February
+DM0783,24-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Tablet,Existing Customers,3388,90,2793.15,1,0,0,0,246,0,0,0,24-02-2025,2025-02,February
+DM0784,06-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Existing Customers,2417,67,3661.81,6,2,2,5033.99,267,0,0,0,06-02-2025,2025-02,February
+DM0785,14-02-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,High Intent,1109,74,1280.78,7,7,7,25450.14,109,0,0,0,14-02-2025,2025-02,February
+DM0786,24-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,Returning Visitors,3639,157,5261.59,14,9,8,30959.37,356,0,0,0,24-04-2025,2025-04,April
+DM0787,15-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,Returning Visitors,1610,35,497.7,3,3,0,11805.42,133,0,0,0,15-04-2025,2025-04,April
+DM0788,06-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Lookalike,989,39,1291.44,5,1,1,4587.37,100,0,0,0,06-04-2025,2025-04,April
+DM0789,13-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Desktop,New Visitors,5772,101,459.3,1,0,0,0,957,0,0,0,13-04-2025,2025-04,April
+DM0790,08-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,Lookalike,2685,151,6835.5,17,4,2,7386.17,262,0,0,0,08-02-2025,2025-02,February
+DM0791,09-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,High Intent,2285,43,769.58,0,0,0,0,139,0,0,0,09-01-2025,2025-01,January
+DM0792,24-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,New Visitors,810,57,2514.81,3,3,2,9061.97,77,0,0,0,24-05-2025,2025-05,May
+DM0793,01-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Tablet,New Visitors,5222,140,18995.44,13,10,7,36889.13,346,0,0,0,01-04-2025,2025-04,April
+DM0794,27-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,2007,53,2839.82,5,2,1,11406.16,202,0,0,0,27-04-2025,2025-04,April
+DM0795,09-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,Lookalike,13304,137,1602.73,7,6,4,13872.46,334,0,0,0,09-05-2025,2025-05,May
+DM0796,12-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,Existing Customers,7019,269,4156.94,59,24,15,75544.54,465,0,0,0,12-05-2025,2025-05,May
+DM0797,18-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,Returning Visitors,6573,100,1483.69,19,12,10,39963.47,493,0,0,0,18-04-2025,2025-04,April
+DM0798,05-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,2666,107,5214.72,10,5,5,16592.75,269,0,0,0,05-05-2025,2025-05,May
+DM0799,21-04-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Lookalike,947,84,2502.98,19,12,9,44176.06,89,0,0,0,21-04-2025,2025-04,April
+DM0800,16-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Lookalike,1253,108,1782.89,22,14,9,53662.47,139,0,0,0,16-01-2025,2025-01,January
+DM0801,22-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Desktop,Returning Visitors,5115,179,2424.26,30,24,17,75532.42,367,0,0,0,22-04-2025,2025-04,April
+DM0802,13-05-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,New Visitors,4546,264,384.32,22,10,6,42045.74,511,0,0,0,13-05-2025,2025-05,May
+DM0803,18-01-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Lookalike,3455,295,5819.57,55,32,23,111327.03,346,0,0,0,18-01-2025,2025-01,January
+DM0804,20-03-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Lookalike,1434,117,2913.44,13,13,9,43493.84,135,0,0,0,20-03-2025,2025-03,March
+DM0805,31-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,High Intent,2062,74,4156.17,10,6,5,13635.51,214,0,0,0,31-03-2025,2025-03,March
+DM0806,21-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,High Intent,2625,168,3280.9,37,22,15,82921.57,265,0,0,0,21-03-2025,2025-03,March
+DM0807,22-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,New Visitors,9467,92,773.38,5,2,1,9250.08,1525,0,0,0,22-04-2025,2025-04,April
+DM0808,14-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Existing Customers,5658,85,3146.8,4,0,0,0,376,0,0,0,14-03-2025,2025-03,March
+DM0809,02-03-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,2255,248,7062.63,51,32,24,115864.58,228,0,0,0,02-03-2025,2025-03,March
+DM0810,10-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Tablet,Returning Visitors,9249,74,751.25,2,2,2,7061.59,231,0,0,0,10-06-2025,2025-06,June
+DM0811,06-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,High Intent,2839,48,910.01,0,0,0,0,200,0,0,0,06-06-2025,2025-06,June
+DM0812,17-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Lookalike,1585,55,5051.41,5,5,3,19706.56,147,0,0,0,17-02-2025,2025-02,February
+DM0813,26-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,1971,94,2536.92,4,4,3,10453.37,221,0,0,0,26-03-2025,2025-03,March
+DM0814,14-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,High Intent,11383,79,671.12,4,0,0,0,260,0,0,0,14-03-2025,2025-03,March
+DM0815,24-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Lookalike,1384,70,3922.08,2,2,2,5827.98,156,0,0,0,24-01-2025,2025-01,January
+DM0816,18-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,High Intent,1824,109,3811.45,15,8,3,31123.65,183,0,0,0,18-05-2025,2025-05,May
+DM0817,25-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Returning Visitors,1324,52,2967.99,4,1,1,3823.87,116,0,0,0,25-01-2025,2025-01,January
+DM0818,07-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,1115,63,2598.95,16,6,6,22835.49,98,0,0,0,07-05-2025,2025-05,May
+DM0819,27-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,Existing Customers,5420,155,2581.39,24,12,8,36519.47,397,0,0,0,27-06-2025,2025-06,June
+DM0820,08-05-2025,Email_Nurture,Email,Retention,Email Platform,West,Desktop,New Visitors,1951,115,223.38,9,9,7,37719.81,224,0,0,0,08-05-2025,2025-05,May
+DM0821,27-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,New Visitors,8159,53,659.36,1,0,0,0,208,0,0,0,27-05-2025,2025-05,May
+DM0822,15-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,New Visitors,3643,69,4371.01,6,5,3,12697.62,250,0,0,0,15-01-2025,2025-01,January
+DM0823,24-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Existing Customers,1425,62,3046.44,5,5,3,14025.9,149,0,0,0,24-04-2025,2025-04,April
+DM0824,17-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,Existing Customers,6592,98,2678.88,1,0,0,0,460,0,0,0,17-06-2025,2025-06,June
+DM0825,19-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,1152,56,3331.76,5,2,2,8442.86,110,0,0,0,19-03-2025,2025-03,March
+DM0826,17-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,Lookalike,3329,89,1843.15,8,2,1,6027.89,222,0,0,0,17-04-2025,2025-04,April
+DM0827,01-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,High Intent,4815,81,2183.44,3,3,3,12169.4,309,0,0,0,01-01-2025,2025-01,January
+DM0828,21-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Lookalike,915,20,868.38,2,0,0,0,93,0,0,0,21-06-2025,2025-06,June
+DM0829,11-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Lookalike,1521,137,2190.71,21,13,8,39940.94,158,0,0,0,11-05-2025,2025-05,May
+DM0830,24-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Desktop,Returning Visitors,4210,151,2623.17,11,8,7,34373.86,287,0,0,0,24-01-2025,2025-01,January
+DM0831,03-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,Returning Visitors,6556,48,512.4,4,2,2,7146.38,175,0,0,0,03-04-2025,2025-04,April
+DM0832,16-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,New Visitors,9319,74,563.07,2,0,0,0,215,0,0,0,16-04-2025,2025-04,April
+DM0833,12-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,Returning Visitors,4612,83,1810.43,5,1,0,1752.43,344,0,0,0,12-03-2025,2025-03,March
+DM0834,29-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,New Visitors,5766,262,3224.63,26,21,18,72496.41,401,0,0,0,29-01-2025,2025-01,January
+DM0835,04-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Lookalike,2235,74,4575.43,5,4,3,15509.64,218,0,0,0,04-02-2025,2025-02,February
+DM0836,26-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,Returning Visitors,5937,134,2637.66,6,2,1,5997.7,402,0,0,0,26-01-2025,2025-01,January
+DM0837,15-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Desktop,Returning Visitors,10127,75,588.47,2,2,1,4899.17,1656,0,0,0,15-05-2025,2025-05,May
+DM0838,05-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Lookalike,3836,115,1766.35,8,7,6,20298.32,251,0,0,0,05-05-2025,2025-05,May
+DM0839,28-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Desktop,Existing Customers,2530,79,5154.27,13,3,2,5805.05,187,0,0,0,28-03-2025,2025-03,March
+DM0840,21-05-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Returning Visitors,2018,166,469.98,22,12,9,43286.37,214,0,0,0,21-05-2025,2025-05,May
+DM0841,25-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,Lookalike,3797,100,1687.87,4,1,1,1815.11,272,0,0,0,25-05-2025,2025-05,May
+DM0842,03-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,Existing Customers,1485,31,1326.08,3,1,0,3553.1,151,0,0,0,03-01-2025,2025-01,January
+DM0843,29-04-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,New Visitors,2073,152,220.87,9,4,2,25755.33,229,0,0,0,29-04-2025,2025-04,April
+DM0844,08-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,High Intent,11008,130,786.27,1,0,0,0,1785,0,0,0,08-05-2025,2025-05,May
+DM0845,01-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,New Visitors,1402,132,2805.99,44,21,14,71268.3,155,0,0,0,01-05-2025,2025-05,May
+DM0846,08-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Tablet,Lookalike,4896,86,1552.57,10,6,6,17728.9,327,0,0,0,08-03-2025,2025-03,March
+DM0847,19-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Tablet,Returning Visitors,6191,182,4228.53,25,15,9,47991.41,407,0,0,0,19-04-2025,2025-04,April
+DM0848,07-05-2025,Email_Nurture,Email,Retention,Email Platform,North,Tablet,Lookalike,6177,286,513.25,35,20,10,96342.94,766,0,0,0,07-05-2025,2025-05,May
+DM0849,28-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Existing Customers,3471,108,1022.2,6,1,1,1522.52,239,0,0,0,28-06-2025,2025-06,June
+DM0850,13-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Returning Visitors,1241,37,1476.12,0,0,0,0,121,0,0,0,13-06-2025,2025-06,June
+DM0851,26-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,3604,218,3712.47,43,12,7,48785.32,366,0,0,0,26-01-2025,2025-01,January
+DM0852,29-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Returning Visitors,5795,106,2150.71,5,5,5,9940,427,0,0,0,29-04-2025,2025-04,April
+DM0853,09-02-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,2738,152,2862.45,22,15,10,60694.95,263,0,0,0,09-02-2025,2025-02,February
+DM0854,04-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Tablet,Existing Customers,7566,132,8461.35,18,10,6,27888.28,553,0,0,0,04-03-2025,2025-03,March
+DM0855,14-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,New Visitors,6023,122,1314.43,2,1,0,2219.83,986,0,0,0,14-02-2025,2025-02,February
+DM0856,08-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Desktop,Lookalike,9933,85,1016.99,4,2,0,6836.23,265,0,0,0,08-02-2025,2025-02,February
+DM0857,11-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,New Visitors,20451,163,2780.42,6,3,3,6419.59,527,0,0,0,11-04-2025,2025-04,April
+DM0858,30-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Existing Customers,3103,158,6634.44,16,11,7,50918.84,293,0,0,0,30-04-2025,2025-04,April
+DM0859,23-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,Returning Visitors,992,51,2133.22,6,6,3,41456.87,88,0,0,0,23-06-2025,2025-06,June
+DM0860,05-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Returning Visitors,5200,108,2031.45,8,2,2,8991.54,376,0,0,0,05-05-2025,2025-05,May
+DM0861,18-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,2762,309,7685.08,61,34,25,149335.51,302,0,0,0,18-01-2025,2025-01,January
+DM0862,20-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,New Visitors,2306,35,663.09,2,1,1,4380.64,161,0,0,0,20-04-2025,2025-04,April
+DM0863,03-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,Existing Customers,5911,70,651.81,2,2,1,6976.38,159,0,0,0,03-04-2025,2025-04,April
+DM0864,03-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Existing Customers,7416,187,3784.44,9,7,6,15297.79,521,0,0,0,03-05-2025,2025-05,May
+DM0865,24-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,New Visitors,2366,73,2895.73,11,8,5,30653.81,224,0,0,0,24-03-2025,2025-03,March
+DM0866,27-06-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Lookalike,2976,265,4281.21,56,37,31,154823.88,278,0,0,0,27-06-2025,2025-06,June
+DM0867,29-04-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,High Intent,6193,432,890.07,26,9,6,41300.92,754,0,0,0,29-04-2025,2025-04,April
+DM0868,07-02-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Lookalike,2875,414,6675.41,34,28,21,91683.88,288,0,0,0,07-02-2025,2025-02,February
+DM0869,09-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Lookalike,1316,66,2654.75,5,5,5,13580.82,130,0,0,0,09-01-2025,2025-01,January
+DM0870,10-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,New Visitors,4404,84,2675.41,8,6,5,15187.62,294,0,0,0,10-04-2025,2025-04,April
+DM0871,23-05-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,1296,91,1289.14,22,6,2,25867.14,138,0,0,0,23-05-2025,2025-05,May
+DM0872,06-03-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,New Visitors,911,58,90.55,4,4,1,12266.52,98,0,0,0,06-03-2025,2025-03,March
+DM0873,19-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Lookalike,2824,49,829.31,1,0,0,0,208,0,0,0,19-05-2025,2025-05,May
+DM0874,15-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,New Visitors,2769,86,6413.77,20,12,8,27026.16,215,0,0,0,15-01-2025,2025-01,January
+DM0875,16-04-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Lookalike,3069,228,4216.23,48,26,22,89434.15,315,0,0,0,16-04-2025,2025-04,April
+DM0876,15-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,New Visitors,6918,98,8333.01,10,7,3,21364.13,519,0,0,0,15-03-2025,2025-03,March
+DM0877,11-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,1532,120,2294.64,16,3,2,12279.65,131,0,0,0,11-01-2025,2025-01,January
+DM0878,09-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,Lookalike,9636,249,13291.7,35,21,17,56211.42,646,0,0,0,09-03-2025,2025-03,March
+DM0879,18-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Desktop,Lookalike,2715,107,2565.12,7,7,6,21300.17,192,0,0,0,18-04-2025,2025-04,April
+DM0880,02-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,Returning Visitors,6953,166,19641.24,18,10,6,27740.7,489,0,0,0,02-06-2025,2025-06,June
+DM0881,02-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,New Visitors,2626,26,163.88,0,0,0,0,392,0,0,0,02-04-2025,2025-04,April
+DM0882,30-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Lookalike,685,36,1580.59,1,0,0,0,79,0,0,0,30-04-2025,2025-04,April
+DM0883,09-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Returning Visitors,2323,202,3436.75,36,19,13,79832.25,223,0,0,0,09-05-2025,2025-05,May
+DM0884,28-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,New Visitors,5319,57,651.83,0,0,0,0,895,0,0,0,28-04-2025,2025-04,April
+DM0885,25-02-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Tablet,High Intent,2019,230,3741.38,45,17,11,72021.09,188,0,0,0,25-02-2025,2025-02,February
+DM0886,28-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,Returning Visitors,5685,67,674.58,4,1,1,1438.71,140,0,0,0,28-06-2025,2025-06,June
+DM0887,21-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,5589,99,1811.67,6,4,3,18707.88,372,0,0,0,21-03-2025,2025-03,March
+DM0888,20-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,High Intent,5640,193,4722.1,18,8,8,19975.6,406,0,0,0,20-01-2025,2025-01,January
+DM0889,05-02-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,New Visitors,2604,170,270.43,17,6,5,31095.79,339,0,0,0,05-02-2025,2025-02,February
+DM0890,06-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,Returning Visitors,3952,42,498.95,1,0,0,0,103,0,0,0,06-01-2025,2025-01,January
+DM0891,29-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,Lookalike,6389,63,735.34,0,0,0,0,987,0,0,0,29-06-2025,2025-06,June
+DM0892,13-04-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,New Visitors,4554,215,331.72,18,10,5,32208.8,555,0,0,0,13-04-2025,2025-04,April
+DM0893,03-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,High Intent,2238,189,4962.99,30,9,7,26173.37,225,0,0,0,03-03-2025,2025-03,March
+DM0894,21-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Existing Customers,6060,85,1608.68,2,2,2,5861.82,387,0,0,0,21-03-2025,2025-03,March
+DM0895,01-02-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,New Visitors,1836,143,3105,23,14,13,41407.93,165,0,0,0,01-02-2025,2025-02,February
+DM0896,26-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,High Intent,3337,64,1303.6,1,0,0,0,210,0,0,0,26-04-2025,2025-04,April
+DM0897,22-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,New Visitors,4592,50,905.21,0,0,0,0,116,0,0,0,22-01-2025,2025-01,January
+DM0898,17-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Lookalike,1584,56,1495.74,6,6,5,22069.47,147,0,0,0,17-06-2025,2025-06,June
+DM0899,04-05-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Tablet,Existing Customers,4734,48,336.27,1,0,0,0,118,0,0,0,04-05-2025,2025-05,May
+DM0900,29-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,Lookalike,3944,38,594.18,2,1,0,3352.84,111,0,0,0,29-04-2025,2025-04,April
+DM0901,03-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,New Visitors,5935,157,2881.25,15,6,4,11845.04,450,0,0,0,03-06-2025,2025-06,June
+DM0902,23-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Lookalike,1072,62,2478.48,3,1,1,3945.23,108,0,0,0,23-01-2025,2025-01,January
+DM0903,08-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Returning Visitors,5232,117,2018.26,6,3,3,12675.19,349,0,0,0,08-05-2025,2025-05,May
+DM0904,17-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Returning Visitors,3810,218,8500.33,13,7,5,25159.02,390,0,0,0,17-06-2025,2025-06,June
+DM0905,16-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,New Visitors,13684,194,1439.15,2,1,1,6242.62,2221,0,0,0,16-03-2025,2025-03,March
+DM0906,12-04-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,Returning Visitors,2512,265,8192.27,37,21,13,64015.73,263,0,0,0,12-04-2025,2025-04,April
+DM0907,22-05-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,1314,122,1660.13,20,12,9,39454.55,116,0,0,0,22-05-2025,2025-05,May
+DM0908,02-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,Returning Visitors,3678,82,1505.67,4,0,0,0,236,0,0,0,02-04-2025,2025-04,April
+DM0909,24-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Returning Visitors,6070,63,1256.7,4,0,0,0,453,0,0,0,24-04-2025,2025-04,April
+DM0910,08-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Lookalike,1811,77,4027.65,4,0,0,0,174,0,0,0,08-01-2025,2025-01,January
+DM0911,14-06-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,New Visitors,4304,421,6294.93,81,45,31,162585.81,439,0,0,0,14-06-2025,2025-06,June
+DM0912,07-05-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,High Intent,1538,154,3866.1,32,15,11,57723.57,158,0,0,0,07-05-2025,2025-05,May
+DM0913,28-02-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Desktop,Lookalike,1418,186,3802.75,29,19,10,73632.65,155,0,0,0,28-02-2025,2025-02,February
+DM0914,06-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Returning Visitors,3219,174,358.4,14,4,3,16117.23,389,0,0,0,06-01-2025,2025-01,January
+DM0915,27-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,Existing Customers,2665,122,4440.1,12,12,8,36044.42,260,0,0,0,27-02-2025,2025-02,February
+DM0916,09-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,High Intent,3899,156,1887.79,1,0,0,0,266,0,0,0,09-06-2025,2025-06,June
+DM0917,05-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,Returning Visitors,14321,141,1425.06,4,4,2,8469.35,2288,0,0,0,05-03-2025,2025-03,March
+DM0918,05-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,High Intent,1361,65,3243.52,4,4,3,19247.26,152,0,0,0,05-03-2025,2025-03,March
+DM0919,19-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,High Intent,2497,139,6883.14,10,10,7,36932.43,260,0,0,0,19-01-2025,2025-01,January
+DM0920,28-04-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,High Intent,3233,243,605.36,24,10,10,36689.81,384,0,0,0,28-04-2025,2025-04,April
+DM0921,17-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,3246,219,3532.83,27,13,7,54350.2,320,0,0,0,17-01-2025,2025-01,January
+DM0922,02-02-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,New Visitors,2567,302,6745.64,19,11,10,49207.58,267,0,0,0,02-02-2025,2025-02,February
+DM0923,07-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Tablet,Existing Customers,8595,158,1286.83,3,0,0,0,1338,0,0,0,07-03-2025,2025-03,March
+DM0924,08-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,New Visitors,2668,104,7605.94,12,3,2,13563.16,260,0,0,0,08-03-2025,2025-03,March
+DM0925,08-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Existing Customers,1239,41,1991.47,4,4,3,19988.06,120,0,0,0,08-01-2025,2025-01,January
+DM0926,20-05-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Returning Visitors,3085,103,8220.81,15,5,2,16412.74,205,0,0,0,20-05-2025,2025-05,May
+DM0927,03-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,New Visitors,3652,17,191.22,1,1,1,1621.64,88,0,0,0,03-04-2025,2025-04,April
+DM0928,19-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Tablet,High Intent,4213,31,582.05,1,1,1,2741.85,298,0,0,0,19-01-2025,2025-01,January
+DM0929,06-02-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Returning Visitors,3267,189,619.59,18,11,9,36774.12,386,0,0,0,06-02-2025,2025-02,February
+DM0930,23-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,High Intent,2491,125,3724,7,6,5,26444.73,238,0,0,0,23-04-2025,2025-04,April
+DM0931,27-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Returning Visitors,3872,193,3088.05,23,12,10,29538.06,284,0,0,0,27-02-2025,2025-02,February
+DM0932,13-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Tablet,Lookalike,8343,119,951.93,6,5,3,21249.94,215,0,0,0,13-01-2025,2025-01,January
+DM0933,29-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,1258,67,2018.46,11,5,4,24344.03,134,0,0,0,29-05-2025,2025-05,May
+DM0934,12-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Mobile,High Intent,4309,162,2583.11,16,11,9,35185.66,296,0,0,0,12-05-2025,2025-05,May
+DM0935,12-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Tablet,New Visitors,4215,91,10934.97,17,8,6,28126.39,308,0,0,0,12-01-2025,2025-01,January
+DM0936,26-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,New Visitors,10165,105,1025.07,2,1,1,4610.37,1588,0,0,0,26-03-2025,2025-03,March
+DM0937,28-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,High Intent,2423,92,1862.46,6,1,1,1423.96,153,0,0,0,28-02-2025,2025-02,February
+DM0938,26-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,New Visitors,3288,81,1589.9,2,1,1,2913.95,224,0,0,0,26-01-2025,2025-01,January
+DM0939,06-04-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,New Visitors,574,69,171.27,9,2,1,5305.72,69,0,0,0,06-04-2025,2025-04,April
+DM0940,28-02-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,High Intent,2612,95,1875.19,21,12,10,37191.78,269,0,0,0,28-02-2025,2025-02,February
+DM0941,05-05-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,2366,191,2375.28,40,19,9,69096.06,272,0,0,0,05-05-2025,2025-05,May
+DM0942,05-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,2635,127,4436.16,22,12,9,43087.75,258,0,0,0,05-04-2025,2025-04,April
+DM0943,29-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,Lookalike,1529,33,622.1,4,2,1,6591.1,87,0,0,0,29-06-2025,2025-06,June
+DM0944,24-03-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Existing Customers,1311,114,1905.72,19,15,10,49186.69,133,0,0,0,24-03-2025,2025-03,March
+DM0945,06-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,New Visitors,2067,67,3394.08,13,2,2,5821.58,216,0,0,0,06-05-2025,2025-05,May
+DM0946,07-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Returning Visitors,8549,104,1646.03,5,0,0,0,573,0,0,0,07-04-2025,2025-04,April
+DM0947,02-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,Existing Customers,1886,64,2084.96,6,6,4,23770.74,173,0,0,0,02-03-2025,2025-03,March
+DM0948,27-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Desktop,High Intent,4499,38,536.28,4,4,3,9858.84,129,0,0,0,27-02-2025,2025-02,February
+DM0949,25-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,High Intent,1080,54,1731.45,4,4,1,13602.69,109,0,0,0,25-01-2025,2025-01,January
+DM0950,22-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,2252,150,10663.8,12,10,8,43336.1,223,0,0,0,22-06-2025,2025-06,June
+DM0951,21-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,Lookalike,8134,185,2673.07,5,0,0,0,580,0,0,0,21-04-2025,2025-04,April
+DM0952,13-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,4153,241,8382.31,20,14,7,41702.42,411,0,0,0,13-05-2025,2025-05,May
+DM0953,12-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Desktop,Lookalike,4236,35,338,1,0,0,0,108,0,0,0,12-06-2025,2025-06,June
+DM0954,26-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Lookalike,3564,130,1660,5,4,3,11945.99,280,0,0,0,26-05-2025,2025-05,May
+DM0955,22-04-2025,Email_Nurture,Email,Retention,Email Platform,West,Desktop,New Visitors,2760,193,352.64,13,3,2,6900.9,299,0,0,0,22-04-2025,2025-04,April
+DM0956,29-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,High Intent,7185,148,3017.26,3,2,1,3648.44,503,0,0,0,29-05-2025,2025-05,May
+DM0957,01-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,1241,57,4242.59,3,3,3,5875.93,122,0,0,0,01-05-2025,2025-05,May
+DM0958,17-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,2960,84,1503.41,5,3,2,8394.86,195,0,0,0,17-04-2025,2025-04,April
+DM0959,11-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,Lookalike,6634,135,4329.87,7,0,0,0,423,0,0,0,11-04-2025,2025-04,April
+DM0960,22-05-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Returning Visitors,5795,287,532.17,25,13,6,62081.96,690,0,0,0,22-05-2025,2025-05,May
+DM0961,19-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Existing Customers,3384,53,1323.46,2,2,0,9642.19,220,0,0,0,19-01-2025,2025-01,January
+DM0962,27-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,New Visitors,11444,175,980.72,3,3,1,7901.16,1872,0,0,0,27-04-2025,2025-04,April
+DM0963,27-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,784,34,720.81,7,2,1,3330.11,87,0,0,0,27-03-2025,2025-03,March
+DM0964,08-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Returning Visitors,2374,100,1869.65,7,7,5,18678.61,171,0,0,0,08-06-2025,2025-06,June
+DM0965,04-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Lookalike,1189,51,2862.23,7,1,1,4550.39,117,0,0,0,04-03-2025,2025-03,March
+DM0966,02-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,3140,173,6275.84,12,7,4,19391.39,299,0,0,0,02-04-2025,2025-04,April
+DM0967,18-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Mobile,New Visitors,4472,64,486.92,1,1,1,4850.63,721,0,0,0,18-02-2025,2025-02,February
+DM0968,12-03-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,Existing Customers,2477,164,309.85,14,12,6,54055.24,299,0,0,0,12-03-2025,2025-03,March
+DM0969,06-05-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,New Visitors,4991,436,1187.36,42,25,18,103869.74,610,0,0,0,06-05-2025,2025-05,May
+DM0970,16-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,High Intent,1620,138,2598.17,17,13,6,54870.18,190,0,0,0,16-06-2025,2025-06,June
+DM0971,17-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,3081,76,1839.28,2,2,2,5316.8,205,0,0,0,17-02-2025,2025-02,February
+DM0972,11-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Lookalike,3702,52,1047.53,2,2,2,6364.33,255,0,0,0,11-01-2025,2025-01,January
+DM0973,28-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Returning Visitors,2515,86,3419.86,18,6,6,21676.51,237,0,0,0,28-06-2025,2025-06,June
+DM0974,17-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Tablet,New Visitors,1920,204,3960.13,39,22,15,71443.4,190,0,0,0,17-01-2025,2025-01,January
+DM0975,24-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,New Visitors,1479,124,209.56,10,4,4,24635.64,174,0,0,0,24-01-2025,2025-01,January
+DM0976,19-06-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Returning Visitors,4253,71,8510.95,13,8,4,27379.82,292,0,0,0,19-06-2025,2025-06,June
+DM0977,05-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,4013,47,619.63,4,3,2,6287.4,272,0,0,0,05-04-2025,2025-04,April
+DM0978,14-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,High Intent,7188,75,874.95,1,0,0,0,1126,0,0,0,14-03-2025,2025-03,March
+DM0979,29-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Existing Customers,1649,36,741.63,1,1,1,1265.34,104,0,0,0,29-06-2025,2025-06,June
+DM0980,15-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,New Visitors,5285,61,1612.56,1,0,0,0,401,0,0,0,15-01-2025,2025-01,January
+DM0981,11-05-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,New Visitors,2050,150,302.06,15,5,3,21485.31,247,0,0,0,11-05-2025,2025-05,May
+DM0982,27-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Desktop,Existing Customers,3997,203,2417.71,22,13,10,40027.43,278,0,0,0,27-05-2025,2025-05,May
+DM0983,09-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,4383,81,1073.87,4,1,1,2409.62,317,0,0,0,09-04-2025,2025-04,April
+DM0984,21-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,High Intent,3061,60,1595.65,4,1,0,1820.29,222,0,0,0,21-02-2025,2025-02,February
+DM0985,14-01-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,New Visitors,1582,119,1962.82,16,11,7,42642.16,187,0,0,0,14-01-2025,2025-01,January
+DM0986,21-04-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,New Visitors,1365,47,972.64,7,4,4,10269.07,154,0,0,0,21-04-2025,2025-04,April
+DM0987,12-04-2025,Email_Nurture,Email,Retention,Email Platform,West,Mobile,New Visitors,1944,141,316.52,12,11,7,39548.84,226,0,0,0,12-04-2025,2025-04,April
+DM0988,25-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Returning Visitors,1588,149,3422.17,26,21,17,73235.23,161,0,0,0,25-06-2025,2025-06,June
+DM0989,14-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Tablet,Returning Visitors,1906,75,2834.74,6,4,2,10898.94,191,0,0,0,14-06-2025,2025-06,June
+DM0990,01-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Tablet,Returning Visitors,1665,110,2582.9,29,13,8,49090.06,150,0,0,0,01-05-2025,2025-05,May
+DM0991,24-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Lookalike,12038,175,4794.8,7,4,4,9079.18,841,0,0,0,24-06-2025,2025-06,June
+DM0992,04-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,Lookalike,5808,80,888.61,2,1,1,2325.71,895,0,0,0,04-05-2025,2025-05,May
+DM0993,07-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Lookalike,2970,228,3345.55,42,31,23,95684.02,305,0,0,0,07-06-2025,2025-06,June
+DM0994,09-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,Returning Visitors,2574,72,1635.27,1,1,1,4051.33,184,0,0,0,09-05-2025,2025-05,May
+DM0995,06-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Desktop,High Intent,4227,146,1767.99,17,8,7,18969.57,287,0,0,0,06-05-2025,2025-05,May
+DM0996,25-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Desktop,Lookalike,9890,110,1166.92,3,2,2,7968.58,1553,0,0,0,25-05-2025,2025-05,May
+DM0997,14-02-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Returning Visitors,2814,344,6220.53,74,37,28,129404.24,261,0,0,0,14-02-2025,2025-02,February
+DM0998,27-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,1670,60,2384.28,8,8,4,27229.86,147,0,0,0,27-02-2025,2025-02,February
+DM0999,18-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,North,Desktop,New Visitors,13735,548,8605.62,58,42,31,135093.55,977,0,0,0,18-01-2025,2025-01,January
+DM1000,13-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,Lookalike,2662,94,3558.08,11,5,3,14718.49,257,0,0,0,13-01-2025,2025-01,January
+DM1001,29-01-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,Returning Visitors,1420,121,322.26,13,6,4,25411.2,162,0,0,0,29-01-2025,2025-01,January
+DM1002,25-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,1607,106,7294.35,8,6,5,30142.56,161,0,0,0,25-02-2025,2025-02,February
+DM1003,13-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,New Visitors,7075,125,2595.01,7,3,2,5876.17,454,0,0,0,13-04-2025,2025-04,April
+DM1004,27-03-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,New Visitors,4360,346,8113.08,60,33,26,136966.36,431,0,0,0,27-03-2025,2025-03,March
+DM1005,22-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,High Intent,1792,81,2632.19,12,4,2,8149.92,168,0,0,0,22-01-2025,2025-01,January
+DM1006,28-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Returning Visitors,970,69,1145.82,10,5,4,24023.69,108,0,0,0,28-01-2025,2025-01,January
+DM1007,23-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,2345,87,4012.66,5,2,1,8347.36,228,0,0,0,23-01-2025,2025-01,January
+DM1008,19-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,New Visitors,1976,88,4543.49,11,7,4,25311.68,198,0,0,0,19-02-2025,2025-02,February
+DM1009,16-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,High Intent,4639,76,2004.76,3,3,2,7205.74,313,0,0,0,16-06-2025,2025-06,June
+DM1010,07-02-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,High Intent,2549,193,3270.58,31,18,12,60313.44,235,0,0,0,07-02-2025,2025-02,February
+DM1011,16-04-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,New Visitors,2720,212,5033.56,42,22,14,76660,278,0,0,0,16-04-2025,2025-04,April
+DM1012,01-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,High Intent,4289,82,6447.13,5,5,2,13090.98,321,0,0,0,01-02-2025,2025-02,February
+DM1013,10-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,Lookalike,11170,124,854.26,2,0,0,0,1803,0,0,0,10-02-2025,2025-02,February
+DM1014,06-02-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,New Visitors,3756,239,626.56,17,15,13,64961.19,483,0,0,0,06-02-2025,2025-02,February
+DM1015,27-06-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,New Visitors,2362,293,5283.37,63,42,30,152126.8,201,0,0,0,27-06-2025,2025-06,June
+DM1016,17-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,Existing Customers,4655,76,1526.64,7,2,1,3340.98,304,0,0,0,17-02-2025,2025-02,February
+DM1017,02-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Existing Customers,2677,36,836.58,1,1,1,2776.9,185,0,0,0,02-06-2025,2025-06,June
+DM1018,27-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,New Visitors,1631,16,705.98,3,2,1,7163.01,141,0,0,0,27-05-2025,2025-05,May
+DM1019,04-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Tablet,High Intent,1849,32,472.31,3,0,0,0,123,0,0,0,04-05-2025,2025-05,May
+DM1020,03-02-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Desktop,New Visitors,4877,126,12869.92,18,12,8,33372.11,334,0,0,0,03-02-2025,2025-02,February
+DM1021,05-03-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,Existing Customers,1968,171,446.83,9,5,4,21608.31,242,0,0,0,05-03-2025,2025-03,March
+DM1022,26-04-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,High Intent,2933,302,7786.82,35,18,9,65068.5,249,0,0,0,26-04-2025,2025-04,April
+DM1023,15-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Returning Visitors,2904,64,1317.39,5,2,2,9809.88,205,0,0,0,15-01-2025,2025-01,January
+DM1024,29-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,High Intent,4823,182,3542.73,23,18,13,58396.5,344,0,0,0,29-03-2025,2025-03,March
+DM1025,15-06-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,769,91,1868.17,18,11,8,40913.94,71,0,0,0,15-06-2025,2025-06,June
+DM1026,24-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Returning Visitors,2029,80,2737.37,7,6,5,24029.13,182,0,0,0,24-03-2025,2025-03,March
+DM1027,23-04-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,2616,201,4986.46,40,23,20,82047.33,260,0,0,0,23-04-2025,2025-04,April
+DM1028,01-05-2025,Email_Nurture,Email,Retention,Email Platform,East,Desktop,New Visitors,2654,162,268.15,22,10,6,40239.17,336,0,0,0,01-05-2025,2025-05,May
+DM1029,03-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,Returning Visitors,3898,162,2500.2,27,11,8,28319.7,270,0,0,0,03-04-2025,2025-04,April
+DM1030,28-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Mobile,Lookalike,13231,253,7161.7,19,7,6,22433.38,942,0,0,0,28-05-2025,2025-05,May
+DM1031,13-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Tablet,Existing Customers,1930,97,3478.47,17,9,8,31836.75,188,0,0,0,13-04-2025,2025-04,April
+DM1032,05-04-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,Existing Customers,4923,104,8813.26,12,5,4,10385.7,310,0,0,0,05-04-2025,2025-04,April
+DM1033,27-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,3570,125,3125.09,10,9,6,31609.87,242,0,0,0,27-01-2025,2025-01,January
+DM1034,05-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Lookalike,10085,270,7867.43,11,11,6,29555.27,718,0,0,0,05-03-2025,2025-03,March
+DM1035,06-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,Returning Visitors,5606,51,1005.93,2,1,1,1832.92,134,0,0,0,06-02-2025,2025-02,February
+DM1036,02-03-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Lookalike,2575,214,2499.1,31,23,15,86969.46,261,0,0,0,02-03-2025,2025-03,March
+DM1037,24-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Mobile,Lookalike,8224,155,18407.3,12,10,7,22513.81,610,0,0,0,24-03-2025,2025-03,March
+DM1038,31-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,Returning Visitors,1710,115,1996,22,7,5,20497.8,163,0,0,0,31-03-2025,2025-03,March
+DM1039,15-03-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Lookalike,3159,71,887.97,10,4,3,12298.7,227,0,0,0,15-03-2025,2025-03,March
+DM1040,10-02-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Existing Customers,1906,140,2759.22,19,16,11,51460.76,177,0,0,0,10-02-2025,2025-02,February
+DM1041,13-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,High Intent,4954,73,915.12,3,2,2,9098.57,122,0,0,0,13-01-2025,2025-01,January
+DM1042,24-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,New Visitors,15356,223,2598.28,7,6,5,20614.5,361,0,0,0,24-03-2025,2025-03,March
+DM1043,23-03-2025,Email_Nurture,Email,Retention,Email Platform,East,Desktop,Lookalike,2495,67,97.99,2,2,1,10665.43,297,0,0,0,23-03-2025,2025-03,March
+DM1044,07-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,2165,117,1723.17,33,20,15,72361.23,241,0,0,0,07-03-2025,2025-03,March
+DM1045,28-05-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Lookalike,1535,179,4022.73,34,15,12,43585.5,151,0,0,0,28-05-2025,2025-05,May
+DM1046,12-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,New Visitors,7444,71,553.31,1,1,0,1803.31,1180,0,0,0,12-02-2025,2025-02,February
+DM1047,30-04-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,New Visitors,1479,179,3530.3,29,10,6,53121.38,146,0,0,0,30-04-2025,2025-04,April
+DM1048,18-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Lookalike,2349,75,3077.71,6,1,1,1208.58,251,0,0,0,18-06-2025,2025-06,June
+DM1049,29-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Mobile,New Visitors,4300,121,22193.17,11,6,4,17898.32,265,0,0,0,29-03-2025,2025-03,March
+DM1050,18-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Desktop,New Visitors,4569,108,2017.49,6,2,1,5552.44,332,0,0,0,18-02-2025,2025-02,February
+DM1051,04-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,New Visitors,1539,67,2684.75,10,3,3,9780.13,142,0,0,0,04-01-2025,2025-01,January
+DM1052,21-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,2216,130,5407.18,19,8,5,35930.74,203,0,0,0,21-02-2025,2025-02,February
+DM1053,16-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Mobile,New Visitors,4140,83,7194.99,7,4,3,13572.83,301,0,0,0,16-03-2025,2025-03,March
+DM1054,30-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,Returning Visitors,1395,63,1395.99,11,5,2,22408.58,146,0,0,0,30-05-2025,2025-05,May
+DM1055,17-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,High Intent,2262,122,5299.9,6,3,2,5414.14,216,0,0,0,17-04-2025,2025-04,April
+DM1056,30-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Lookalike,5899,259,3462.3,32,19,14,54275.63,411,0,0,0,30-04-2025,2025-04,April
+DM1057,01-01-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,Existing Customers,1901,64,100.33,6,1,1,3496.55,232,0,0,0,01-01-2025,2025-01,January
+DM1058,21-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,High Intent,1043,33,1170.36,4,3,3,9916.31,103,0,0,0,21-01-2025,2025-01,January
+DM1059,10-06-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Mobile,Lookalike,8294,63,845.27,2,1,1,1872.18,1295,0,0,0,10-06-2025,2025-06,June
+DM1060,15-01-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,High Intent,1808,214,5195.08,40,32,19,107450.93,178,0,0,0,15-01-2025,2025-01,January
+DM1061,05-01-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,New Visitors,1201,84,2357.31,12,10,9,35087.41,118,0,0,0,05-01-2025,2025-01,January
+DM1062,13-03-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,High Intent,1222,66,161.47,9,4,3,28366,158,0,0,0,13-03-2025,2025-03,March
+DM1063,29-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Lookalike,2112,73,1439.5,11,7,6,18321.65,147,0,0,0,29-05-2025,2025-05,May
+DM1064,05-02-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,New Visitors,5331,398,385.51,34,17,13,53179.15,644,0,0,0,05-02-2025,2025-02,February
+DM1065,26-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,Returning Visitors,4240,165,2498.27,30,8,5,16901.44,298,0,0,0,26-01-2025,2025-01,January
+DM1066,29-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,3032,66,2725.65,7,3,3,11496.52,284,0,0,0,29-05-2025,2025-05,May
+DM1067,12-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Returning Visitors,767,43,1997.69,3,3,2,3899.7,73,0,0,0,12-05-2025,2025-05,May
+DM1068,11-02-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,Lookalike,1968,174,413.78,16,13,12,52800.57,227,0,0,0,11-02-2025,2025-02,February
+DM1069,21-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Desktop,High Intent,7924,103,836.31,2,2,2,3785.09,1265,0,0,0,21-02-2025,2025-02,February
+DM1070,02-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,4856,235,7258.94,25,9,7,30681.68,432,0,0,0,02-02-2025,2025-02,February
+DM1071,07-03-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,New Visitors,1226,106,2185.1,23,6,6,27814.39,122,0,0,0,07-03-2025,2025-03,March
+DM1072,23-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,High Intent,5703,255,3600.66,20,13,9,52409.22,384,0,0,0,23-05-2025,2025-05,May
+DM1073,26-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,Lookalike,3740,117,1358.41,9,8,4,37713.46,248,0,0,0,26-01-2025,2025-01,January
+DM1074,17-06-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,New Visitors,2582,133,256.82,8,4,4,14049.17,347,0,0,0,17-06-2025,2025-06,June
+DM1075,19-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Returning Visitors,1214,54,1132.47,13,3,2,6505.89,123,0,0,0,19-01-2025,2025-01,January
+DM1076,02-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,Returning Visitors,2701,205,3025.8,52,17,13,58461.93,271,0,0,0,02-03-2025,2025-03,March
+DM1077,01-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,1503,65,3387.71,8,2,2,15256.59,169,0,0,0,01-02-2025,2025-02,February
+DM1078,20-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,8727,184,3422.61,8,2,2,6082.43,596,0,0,0,20-03-2025,2025-03,March
+DM1079,24-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Mobile,New Visitors,11650,60,450.79,0,0,0,0,1818,0,0,0,24-04-2025,2025-04,April
+DM1080,01-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Tablet,Returning Visitors,5596,77,1396.94,3,2,2,5602.23,377,0,0,0,01-03-2025,2025-03,March
+DM1081,19-03-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,Returning Visitors,11665,92,1193.06,3,3,2,6277.18,284,0,0,0,19-03-2025,2025-03,March
+DM1082,20-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,New Visitors,3793,66,5670.72,5,5,3,15127.55,247,0,0,0,20-01-2025,2025-01,January
+DM1083,04-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,Returning Visitors,2335,27,744.44,0,0,0,0,170,0,0,0,04-06-2025,2025-06,June
+DM1084,04-04-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,New Visitors,1574,172,4513.8,24,12,7,41700.01,152,0,0,0,04-04-2025,2025-04,April
+DM1085,28-06-2025,Email_Nurture,Email,Retention,Email Platform,East,Mobile,Returning Visitors,5053,421,872.74,41,25,22,102703.51,604,0,0,0,28-06-2025,2025-06,June
+DM1086,23-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,6406,108,2749.17,9,4,3,20959.75,449,0,0,0,23-03-2025,2025-03,March
+DM1087,12-04-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,New Visitors,3351,173,3709.69,42,20,17,86495.12,356,0,0,0,12-04-2025,2025-04,April
+DM1088,20-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,1254,65,3225.69,6,2,1,10048.32,124,0,0,0,20-05-2025,2025-05,May
+DM1089,10-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,Returning Visitors,12144,185,4189.96,4,3,3,8546.91,843,0,0,0,10-05-2025,2025-05,May
+DM1090,28-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Returning Visitors,5418,108,1680.75,5,1,0,2447.07,377,0,0,0,28-01-2025,2025-01,January
+DM1091,26-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Tablet,Returning Visitors,2185,111,4852.44,8,6,5,18985.99,210,0,0,0,26-04-2025,2025-04,April
+DM1092,14-01-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,High Intent,2661,248,3597.94,16,9,5,32675.72,287,0,0,0,14-01-2025,2025-01,January
+DM1093,18-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,Lookalike,5145,55,713.72,2,2,1,6162.3,134,0,0,0,18-06-2025,2025-06,June
+DM1094,22-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,1757,77,3168.84,5,2,0,10705.03,184,0,0,0,22-05-2025,2025-05,May
+DM1095,15-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,New Visitors,2607,39,873.62,0,0,0,0,175,0,0,0,15-05-2025,2025-05,May
+DM1096,12-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Desktop,New Visitors,3254,94,7892.91,8,5,2,15424.03,240,0,0,0,12-03-2025,2025-03,March
+DM1097,23-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Lookalike,3664,55,1025.56,2,0,0,0,238,0,0,0,23-04-2025,2025-04,April
+DM1098,26-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Lookalike,1084,39,1456.82,5,3,3,11361.19,110,0,0,0,26-06-2025,2025-06,June
+DM1099,26-04-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Mobile,New Visitors,5926,54,1033.56,4,1,1,2296.29,441,0,0,0,26-04-2025,2025-04,April
+DM1100,29-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Mobile,Lookalike,4134,152,2334.87,23,8,8,23381.23,291,0,0,0,29-06-2025,2025-06,June
+DM1101,13-02-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,New Visitors,1188,41,719.31,9,3,2,10418.85,108,0,0,0,13-02-2025,2025-02,February
+DM1102,25-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Lookalike,3393,72,1967.82,4,2,2,2814.12,221,0,0,0,25-02-2025,2025-02,February
+DM1103,17-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Tablet,Existing Customers,5909,93,2310.75,2,0,0,0,415,0,0,0,17-03-2025,2025-03,March
+DM1104,16-04-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Mobile,Lookalike,4252,44,435.04,3,1,1,1892.3,113,0,0,0,16-04-2025,2025-04,April
+DM1105,10-02-2025,Display_Retargeting,Display,Retargeting,Google Ads,North,Desktop,High Intent,6890,60,1034.44,3,2,2,8897.23,156,0,0,0,10-02-2025,2025-02,February
+DM1106,28-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,Existing Customers,3040,47,1130.01,0,0,0,0,206,0,0,0,28-01-2025,2025-01,January
+DM1107,22-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,West,Desktop,New Visitors,4185,89,1700.83,2,2,2,7689.35,290,0,0,0,22-02-2025,2025-02,February
+DM1108,28-03-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Mobile,Lookalike,1053,78,1379.23,12,10,6,35058.51,102,0,0,0,28-03-2025,2025-03,March
+DM1109,29-03-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Lookalike,934,52,1030.65,14,9,7,30698.27,92,0,0,0,29-03-2025,2025-03,March
+DM1110,04-01-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Mobile,New Visitors,7437,130,2205.15,3,2,2,6575.08,516,0,0,0,04-01-2025,2025-01,January
+DM1111,14-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Mobile,High Intent,380,10,535.07,2,0,0,0,33,0,0,0,14-03-2025,2025-03,March
+DM1112,31-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,South,Mobile,Lookalike,8090,155,12205.8,10,9,7,20074.46,541,0,0,0,31-03-2025,2025-03,March
+DM1113,28-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,New Visitors,10279,81,479.36,2,1,0,4055.11,1701,0,0,0,28-01-2025,2025-01,January
+DM1114,13-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Tablet,New Visitors,2013,84,3634.34,11,6,4,32403.13,204,0,0,0,13-05-2025,2025-05,May
+DM1115,19-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Returning Visitors,3847,409,12218.62,78,44,31,156860.68,377,0,0,0,19-01-2025,2025-01,January
+DM1116,17-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,1394,81,4454.98,5,4,4,22498.73,142,0,0,0,17-06-2025,2025-06,June
+DM1117,20-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Desktop,New Visitors,4202,64,5864.92,8,4,1,11154.19,291,0,0,0,20-03-2025,2025-03,March
+DM1118,28-05-2025,Email_Nurture,Email,Retention,Email Platform,East,Tablet,High Intent,2975,317,555.13,31,19,12,85607.41,336,0,0,0,28-05-2025,2025-05,May
+DM1119,20-02-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,Lookalike,1946,140,445.05,10,7,5,27920.55,242,0,0,0,20-02-2025,2025-02,February
+DM1120,01-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,East,Mobile,Lookalike,6193,74,659.95,3,0,0,0,971,0,0,0,01-03-2025,2025-03,March
+DM1121,23-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Mobile,High Intent,8542,80,809.63,1,0,0,0,210,0,0,0,23-06-2025,2025-06,June
+DM1122,17-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,New Visitors,2146,120,3407.04,12,8,6,20940.89,220,0,0,0,17-06-2025,2025-06,June
+DM1123,04-01-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,High Intent,2057,149,327.45,14,5,4,12126.11,238,0,0,0,04-01-2025,2025-01,January
+DM1124,03-05-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,Lookalike,3588,108,1365,12,1,0,5097.11,240,0,0,0,03-05-2025,2025-05,May
+DM1125,08-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,Returning Visitors,7590,90,1246.57,2,2,2,4577.15,514,0,0,0,08-06-2025,2025-06,June
+DM1126,25-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Lookalike,3185,111,4890.34,7,2,1,6465.27,301,0,0,0,25-02-2025,2025-02,February
+DM1127,25-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Returning Visitors,1367,97,4704.77,13,5,5,14366.95,125,0,0,0,25-05-2025,2025-05,May
+DM1128,03-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Lookalike,1982,102,3254.55,6,6,5,15944.54,181,0,0,0,03-03-2025,2025-03,March
+DM1129,22-04-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,High Intent,2098,89,240.54,8,7,3,33117.7,238,0,0,0,22-04-2025,2025-04,April
+DM1130,21-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,High Intent,4018,145,5080.74,14,14,12,52855.4,443,0,0,0,21-05-2025,2025-05,May
+DM1131,30-01-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,New Visitors,2797,226,507.86,20,14,10,46636.95,323,0,0,0,30-01-2025,2025-01,January
+DM1132,29-04-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,High Intent,695,48,597.84,9,5,3,15600.73,64,0,0,0,29-04-2025,2025-04,April
+DM1133,15-03-2025,Email_Nurture,Email,Retention,Email Platform,East,Desktop,Existing Customers,2645,191,405.26,14,5,4,34180.6,310,0,0,0,15-03-2025,2025-03,March
+DM1134,19-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,1428,87,1772.13,21,8,7,25118.16,138,0,0,0,19-01-2025,2025-01,January
+DM1135,09-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,Existing Customers,20104,357,2747.84,4,1,0,3008.62,3229,0,0,0,09-05-2025,2025-05,May
+DM1136,20-06-2025,Email_Nurture,Email,Retention,Email Platform,South,Desktop,Existing Customers,1470,33,65.07,3,2,2,4356.16,166,0,0,0,20-06-2025,2025-06,June
+DM1137,15-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,East,Desktop,Returning Visitors,5291,130,2773.29,7,6,3,21104.09,356,0,0,0,15-05-2025,2025-05,May
+DM1138,19-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Desktop,New Visitors,2983,74,1199.18,5,1,0,3950.28,228,0,0,0,19-02-2025,2025-02,February
+DM1139,17-06-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,New Visitors,4299,52,2014.1,3,0,0,0,339,0,0,0,17-06-2025,2025-06,June
+DM1140,19-04-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Desktop,Returning Visitors,3837,254,6883,46,15,12,43080.63,384,0,0,0,19-04-2025,2025-04,April
+DM1141,10-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Desktop,Returning Visitors,1373,62,2298.85,10,10,9,45987.49,136,0,0,0,10-04-2025,2025-04,April
+DM1142,29-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Existing Customers,1347,58,2036.02,4,3,3,12639.27,144,0,0,0,29-03-2025,2025-03,March
+DM1143,21-02-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,New Visitors,1575,29,1397.33,1,1,1,1647.03,177,0,0,0,21-02-2025,2025-02,February
+DM1144,20-05-2025,Email_Nurture,Email,Retention,Email Platform,North,Desktop,New Visitors,2936,141,266.18,13,10,6,41655.4,384,0,0,0,20-05-2025,2025-05,May
+DM1145,29-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,High Intent,8481,116,1116.19,3,0,0,0,213,0,0,0,29-06-2025,2025-06,June
+DM1146,02-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,7523,361,6495.35,45,30,20,83010.2,521,0,0,0,02-02-2025,2025-02,February
+DM1147,29-04-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Existing Customers,1492,97,2951.37,14,6,5,23030.63,126,0,0,0,29-04-2025,2025-04,April
+DM1148,20-01-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,2245,180,2908.64,18,7,6,35390.98,223,0,0,0,20-01-2025,2025-01,January
+DM1149,31-03-2025,YouTube_Awareness,Video,Awareness,Google Ads,South,Desktop,Returning Visitors,34299,287,2786.94,6,3,2,8322.94,5514,0,0,0,31-03-2025,2025-03,March
+DM1150,16-05-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Lookalike,1405,109,2543.97,7,5,5,16497.25,138,0,0,0,16-05-2025,2025-05,May
+DM1151,25-05-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Returning Visitors,3945,331,5341.35,53,38,25,161327.01,421,0,0,0,25-05-2025,2025-05,May
+DM1152,25-02-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,New Visitors,1676,44,885.32,1,0,0,0,104,0,0,0,25-02-2025,2025-02,February
+DM1153,24-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,Existing Customers,5805,52,728.47,0,0,0,0,141,0,0,0,24-06-2025,2025-06,June
+DM1154,21-06-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,Existing Customers,1466,83,3489.18,15,8,5,33261.49,137,0,0,0,21-06-2025,2025-06,June
+DM1155,18-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,West,Desktop,New Visitors,4381,283,12321.65,24,10,6,31798.19,418,0,0,0,18-05-2025,2025-05,May
+DM1156,02-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Tablet,High Intent,1232,45,2031.66,4,1,1,4922.01,131,0,0,0,02-04-2025,2025-04,April
+DM1157,22-01-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Mobile,Returning Visitors,1061,122,2203.46,13,5,5,14770.21,121,0,0,0,22-01-2025,2025-01,January
+DM1158,01-05-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,High Intent,1250,82,185.19,8,2,2,6786.76,169,0,0,0,01-05-2025,2025-05,May
+DM1159,22-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,New Visitors,2579,31,270.62,0,0,0,0,381,0,0,0,22-02-2025,2025-02,February
+DM1160,04-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Mobile,New Visitors,6280,59,492.54,4,4,2,9000.92,164,0,0,0,04-01-2025,2025-01,January
+DM1161,07-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Desktop,New Visitors,1454,62,2261.52,2,2,1,10555.14,140,0,0,0,07-03-2025,2025-03,March
+DM1162,19-06-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,New Visitors,1028,120,1438.13,28,16,11,62803.19,107,0,0,0,19-06-2025,2025-06,June
+DM1163,21-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Mobile,High Intent,3041,162,2548.95,13,10,7,33110.19,200,0,0,0,21-01-2025,2025-01,January
+DM1164,05-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,East,Desktop,High Intent,10099,206,21777.58,25,9,7,25209.82,732,0,0,0,05-01-2025,2025-01,January
+DM1165,13-01-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Desktop,Lookalike,1808,82,3492.73,4,3,3,11879.7,194,0,0,0,13-01-2025,2025-01,January
+DM1166,01-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Mobile,High Intent,6073,89,735.85,2,1,1,1518.66,973,0,0,0,01-05-2025,2025-05,May
+DM1167,13-02-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,High Intent,20990,228,2491.98,3,2,1,4508.4,3294,0,0,0,13-02-2025,2025-02,February
+DM1168,18-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Lookalike,1299,39,1923.88,11,3,2,15392.11,135,0,0,0,18-03-2025,2025-03,March
+DM1169,04-05-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Mobile,Existing Customers,19229,165,835.37,3,3,2,5724.65,3028,0,0,0,04-05-2025,2025-05,May
+DM1170,25-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Tablet,New Visitors,2330,129,4189.61,15,7,3,23672.33,242,0,0,0,25-03-2025,2025-03,March
+DM1171,08-01-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,West,Desktop,Returning Visitors,4504,181,3268.42,16,15,11,49509.85,296,0,0,0,08-01-2025,2025-01,January
+DM1172,12-03-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,High Intent,2367,161,3736.61,35,17,10,72711.41,213,0,0,0,12-03-2025,2025-03,March
+DM1173,19-01-2025,Display_Retargeting,Display,Retargeting,Google Ads,West,Desktop,Lookalike,5627,42,515.15,2,2,2,6020.24,136,0,0,0,19-01-2025,2025-01,January
+DM1174,26-05-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,South,Desktop,Lookalike,5123,58,1133.75,7,3,2,6973.36,371,0,0,0,26-05-2025,2025-05,May
+DM1175,14-02-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,South,Tablet,Returning Visitors,7195,262,3652.57,38,16,10,42733.38,461,0,0,0,14-02-2025,2025-02,February
+DM1176,22-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,South,Mobile,Lookalike,1359,66,2009.42,5,5,5,12699.95,140,0,0,0,22-05-2025,2025-05,May
+DM1177,15-05-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Lookalike,2763,136,4685.17,8,7,5,12622.18,284,0,0,0,15-05-2025,2025-05,May
+DM1178,06-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,South,Desktop,New Visitors,8367,104,1518.53,3,1,0,4466.73,238,0,0,0,06-06-2025,2025-06,June
+DM1179,06-05-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Mobile,Lookalike,4789,487,10415.58,76,40,28,136266.24,459,0,0,0,06-05-2025,2025-05,May
+DM1180,13-02-2025,Email_Nurture,Email,Retention,Email Platform,North,Mobile,Lookalike,2985,218,454.18,18,17,11,62453.52,362,0,0,0,13-02-2025,2025-02,February
+DM1181,07-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,Lookalike,2032,126,3476.67,7,5,3,20862.15,198,0,0,0,07-03-2025,2025-03,March
+DM1182,25-04-2025,Google_Search_Brand,Search,Brand,Google Ads,South,Desktop,Returning Visitors,1044,75,1437.52,15,7,5,29475.71,100,0,0,0,25-04-2025,2025-04,April
+DM1183,16-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,High Intent,1099,40,2271.43,1,1,0,1410.08,109,0,0,0,16-03-2025,2025-03,March
+DM1184,22-03-2025,Meta_Prospecting,Paid Social,Prospecting,Meta Ads,North,Mobile,New Visitors,3398,61,1238.08,3,2,2,10798.16,215,0,0,0,22-03-2025,2025-03,March
+DM1185,30-01-2025,Google_Search_Brand,Search,Brand,Google Ads,North,Desktop,Lookalike,3332,295,3902.04,54,22,14,70960.37,334,0,0,0,30-01-2025,2025-01,January
+DM1186,04-03-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,West,Desktop,New Visitors,6051,144,9031.67,24,9,5,32565,430,0,0,0,04-03-2025,2025-03,March
+DM1187,11-03-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,Returning Visitors,2968,204,4056.51,28,12,10,50820.86,295,0,0,0,11-03-2025,2025-03,March
+DM1188,22-01-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Desktop,New Visitors,1400,87,2727.77,25,10,8,40967.37,132,0,0,0,22-01-2025,2025-01,January
+DM1189,18-03-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,North,Mobile,New Visitors,2024,63,1812.44,11,5,4,16130.28,207,0,0,0,18-03-2025,2025-03,March
+DM1190,07-03-2025,Email_Nurture,Email,Retention,Email Platform,South,Mobile,New Visitors,1663,124,228.89,8,3,3,11076.52,206,0,0,0,07-03-2025,2025-03,March
+DM1191,30-04-2025,YouTube_Awareness,Video,Awareness,Google Ads,West,Desktop,Existing Customers,6627,100,1090.14,1,1,0,2710.77,979,0,0,0,30-04-2025,2025-04,April
+DM1192,06-04-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,Existing Customers,4859,214,3584.5,19,11,8,27052.77,317,0,0,0,06-04-2025,2025-04,April
+DM1193,09-01-2025,YouTube_Awareness,Video,Awareness,Google Ads,North,Desktop,New Visitors,5065,63,547.82,1,1,1,6921.94,794,0,0,0,09-01-2025,2025-01,January
+DM1194,28-06-2025,Google_Search_Brand,Search,Brand,Google Ads,East,Desktop,Lookalike,1968,87,2766.06,14,13,11,41053.26,220,0,0,0,28-06-2025,2025-06,June
+DM1195,02-06-2025,Display_Retargeting,Display,Retargeting,Google Ads,East,Mobile,New Visitors,8750,71,1075.81,2,0,0,0,194,0,0,0,02-06-2025,2025-06,June
+DM1196,24-04-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Mobile,Returning Visitors,2300,125,2242.22,17,11,11,27923.68,227,0,0,0,24-04-2025,2025-04,April
+DM1197,26-04-2025,Google_Search_Brand,Search,Brand,Google Ads,West,Desktop,New Visitors,1822,120,2304.4,23,9,7,38725.8,176,0,0,0,26-04-2025,2025-04,April
+DM1198,20-04-2025,Google_Search_Generic,Search,Non-Brand,Google Ads,East,Mobile,Returning Visitors,2396,83,3685.07,8,2,2,11261.5,273,0,0,0,20-04-2025,2025-04,April
+DM1199,14-01-2025,LinkedIn_LeadGen,Paid Social,B2B,LinkedIn Ads,North,Mobile,High Intent,3435,79,7901.19,14,4,2,16964.09,249,0,0,0,14-01-2025,2025-01,January
+DM1200,01-06-2025,Meta_Retargeting,Paid Social,Retargeting,Meta Ads,East,Mobile,New Visitors,1953,93,1407.25,10,9,5,34700.35,137,0,0,0,01-06-2025,2025-06,June
